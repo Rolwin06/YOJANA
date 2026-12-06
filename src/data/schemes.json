@@ -1,0 +1,2642 @@
+[
+  {
+    "id": "pm-kisan",
+    "category": "income_support",
+    "name": {
+      "en": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "kn": "ಪಿಎಂ-ಕಿಸಾನ್ (ಪ್ರಧಾನ ಮಂತ್ರಿ ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ)"
+    },
+    "department": {
+      "en": "Ministry of Agriculture & Farmers Welfare, Govt. of India (Implemented via Dept. of Agriculture, Karnataka)",
+      "kn": "ಕೃಷಿ ಮತ್ತು ರೈತರ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯ, ಭಾರತ ಸರ್ಕಾರ (ಕರ್ನಾಟಕ ಕೃಷಿ ಇಲಾಖೆಯ ಮೂಲಕ)"
+    },
+    "shortDescription": {
+      "en": "Direct income support of ₹6,000 per year in three equal installments to landholding farmer families.",
+      "kn": "ಭೂಮಿ ಹೊಂದಿರುವ ರೈತ ಕುಟುಂಬಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ₹6,000 ನೇರ ಆದಾಯ ಬೆಂಬಲವನ್ನು ಮೂರು ಸಮಾನ ಕಂತುಗಳಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ."
+    },
+    "benefits": {
+      "en": "Eligible landholding farmer families receive ₹6,000 per year, transferred directly to their Aadhaar-linked bank account in three installments of ₹2,000 every four months.",
+      "kn": "ಅರ್ಹ ಭೂಮಿ ಹೊಂದಿರುವ ರೈತ ಕುಟುಂಬಗಳಿಗೆ ಪ್ರತಿ ವರ್ಷ ₹6,000 (ನಾಲ್ಕು ತಿಂಗಳಿಗೊಮ್ಮೆ ₹2,000 ರಂತೆ ಮೂರು ಕಂತುಗಳಲ್ಲಿ) ನೇರವಾಗಿ ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮಾ ಮಾಡಲಾಗುತ್ತದೆ."
+    },
+    "eligibilityRules": {
+      "requiresLandOwnership": true,
+      "allowedLandOwnership": [
+        "owner"
+      ],
+      "allowedLandSizes": [
+        "small_marginal",
+        "medium",
+        "large",
+        "unknown"
+      ],
+      "requiredDocs": [
+        "aadhaar",
+        "rtc",
+        "aadhaar_bank"
+      ],
+      "optionalDocs": [
+        "fruits_id"
+      ]
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "Must be a landholding farmer family with cultivable land recorded in the state land records (RTC/Pahani).",
+        "Aadhaar must be linked to the active bank account (NPCI seeded) and eKYC must be completed."
+      ],
+      "kn": [
+        "ರಾಜ್ಯದ ಭೂ ದಾಖಲೆಗಳಲ್ಲಿ (RTC/ಪಹಣಿ) ಸಾಗುವಳಿ ಭೂಮಿ ಹೊಂದಿರುವ ರೈತ ಕುಟುಂಬವಾಗಿರಬೇಕು.",
+        "ಆಧಾರ್ ಕಾರ್ಡ್ ಸಕ್ರಿಯ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಲಿಂಕ್ ಆಗಿರಬೇಕು (NPCI) ಮತ್ತು eKYC ಪೂರ್ಣಗೊಂಡಿರಬೇಕು."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Institutional landholders, current or retired government employees (except Group D/MTS), income tax payers, and constitutional post holders.",
+        "Landless agricultural laborers and tenant farmers without land recorded in their name."
+      ],
+      "kn": [
+        "ಸಾಂಸ್ಥಿಕ ಭೂಮಾಲೀಕರು, ಸರ್ಕಾರಿ ನೌಕರರು/ನಿವೃತ್ತರು (ಗ್ರೂಪ್ ಡಿ ಹೊರತುಪಡಿಸಿ), ಆದಾಯ ತೆರಿಗೆ ಪಾವತಿದಾರರು.",
+        "ತಮ್ಮ ಹೆಸರಿನಲ್ಲಿ ಭೂಮಿ ದಾಖಲೆ ಇಲ್ಲದ ಭೂರಹಿತ ಕೃಷಿ ಕಾರ್ಮಿಕರು ಮತ್ತು ಗುತ್ತಿಗೆ ರೈತರು."
+      ]
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "rtc",
+        "name": {
+          "en": "RTC / Pahani (Land Ownership Record)",
+          "kn": "ಆರ್‌ಟಿಸಿ (RTC) / ಪಹಣಿ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar_bank",
+        "name": {
+          "en": "Aadhaar-linked Bank Account (DBT/NPCI enabled)",
+          "kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವ ಬ್ಯಾಂಕ್ ಖಾತೆ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "fruits_id",
+        "name": {
+          "en": "FRUITS ID (used in Karnataka for farmer verification)",
+          "kn": "ಫ್ರೂಟ್ಸ್ (FRUITS) ಐಡಿ"
+        },
+        "type": "conditional"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "Prepare your Aadhaar card, latest RTC/Pahani, and bank passbook.",
+        "Ensure your Aadhaar is linked to your bank account for Direct Benefit Transfer (DBT) at your bank.",
+        "Visit the official PM-KISAN portal (pmkisan.gov.in) or visit your nearest Common Service Centre (CSC) or Raitha Samparka Kendra (RSK).",
+        "Submit New Farmer Registration with your Aadhaar and land details, and complete biometric/OTP eKYC.",
+        "After submission, your application is verified by the state revenue/agriculture nodal officer.",
+        "Check your status anytime on pmkisan.gov.in under 'Know Your Status'."
+      ],
+      "kn": [
+        "ನಿಮ್ಮ ಆಧಾರ್ ಕಾರ್ಡ್, ಇತ್ತೀಚಿನ ಆರ್‌ಟಿಸಿ/ಪಹಣಿ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ ಸಿದ್ಧಪಡಿಸಿ.",
+        "ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಆಧಾರ್ (DBT/NPCI) ಲಿಂಕ್ ಆಗಿದೆಯೇ ಎಂದು ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+        "ಅಧಿಕೃತ PM-KISAN ಪೋರ್ಟಲ್ (pmkisan.gov.in) ಅಥವಾ ಹತ್ತಿರದ CSC ಕೇಂದ್ರ / ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರಕ್ಕೆ (RSK) ಭೇಟಿ ನೀಡಿ.",
+        "ಆಧಾರ್ ಮತ್ತು ಭೂಮಿ ವಿವರಗಳೊಂದಿಗೆ ಹೊಸ ರೈತ ನೋಂದಣಿ ಮಾಡಿ ಮತ್ತು eKYC ಪೂರ್ಣಗೊಳಿಸಿ.",
+        "ಸಲ್ಲಿಕೆಯ ನಂತರ, ರಾಜ್ಯ ಕಂದಾಯ/ಕೃಷಿ ಅಧಿಕಾರಿಗಳು ನಿಮ್ಮ ದಾಖಲೆಗಳನ್ನು ಪರಿಶೀಲಿಸುತ್ತಾರೆ.",
+        "pmkisan.gov.in ನಲ್ಲಿ 'Know Your Status' ಮೂಲಕ ಅರ್ಜಿಯ ಸ್ಥಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಬಹುದು."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "Common Service Centre (CSC)",
+        "Raitha Samparka Kendra (RSK)",
+        "Grama One Centre"
+      ],
+      "kn": [
+        "ಸಾಮಾನ್ಯ ಸೇವಾ ಕೇಂದ್ರ (CSC)",
+        "ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ (RSK)",
+        "ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರ"
+      ]
+    },
+    "officialPortal": "https://pmkisan.gov.in/",
+    "officialSourceUrl": "https://pmkisan.gov.in/",
+    "contactInfo": {
+      "en": "PM-KISAN Helpline: 155261 / 011-24300606",
+      "kn": "ಪಿಎಂ-ಕಿಸಾನ್ ಸಹಾಯವಾಣಿ: 155261 / 011-24300606"
+    },
+    "commonMistakes": {
+      "en": [
+        "Not completing mandatory eKYC on the PM-KISAN portal.",
+        "Bank account not seeded with Aadhaar (NPCI) for DBT payments.",
+        "Mismatch between name on Aadhaar card and RTC/Pahani."
+      ],
+      "kn": [
+        "PM-KISAN ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಕಡ್ಡಾಯ eKYC ಪೂರ್ಣಗೊಳಿಸದಿರುವುದು.",
+        "ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಆಧಾರ್ (NPCI) ಲಿಂಕ್ ಆಗದಿರುವುದು.",
+        "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಪಹಣಿಯಲ್ಲಿರುವ ಹೆಸರಿನಲ್ಲಿ ವ್ಯತ್ಯಾಸವಿರುವುದು."
+      ]
+    },
+    "lastVerified": "2026-03-01",
+    "beneficiaryCategory": "farmer",
+    "level": "central",
+    "applicableStates": [
+      "all_india"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "raitha-siri",
+    "category": "income_support",
+    "name": {
+      "en": "Karnataka Raitha Siri Scheme",
+      "kn": "ಕರ್ನಾಟಕ ರೈತ ಸಿರಿ ಯೋಜನೆ"
+    },
+    "department": {
+      "en": "Department of Agriculture, Government of Karnataka",
+      "kn": "ಕೃಷಿ ಇಲಾಖೆ, ಕರ್ನಾಟಕ ಸರ್ಕಾರ"
+    },
+    "shortDescription": {
+      "en": "Financial assistance to encourage Karnataka farmers to cultivate minor millets (Siridhanya).",
+      "kn": "ಕರ್ನಾಟಕದ ರೈತರಿಗೆ ಸಿರಿಧಾನ್ಯಗಳನ್ನು (ರಾಗಿ, ನವಣೆ, ಸಾಮೆ ಇತ್ಯಾದಿ) ಬೆಳೆಯಲು ಪ್ರೋತ್ಸಾಹಧನ ನೀಡುವ ಯೋಜನೆ."
+    },
+    "benefits": {
+      "en": "Provides financial assistance per hectare (historically ₹10,000 per hectare, subject to current state budget/notification) via DBT to farmers cultivating notified minor millets. Verification required for current season rate.",
+      "kn": "ಅಧಿಸೂಚಿತ ಸಿರಿಧಾನ್ಯಗಳನ್ನು ಬೆಳೆಯುವ ರೈತರಿಗೆ ಪ್ರತಿ ಹೆಕ್ಟೇರ್‌ಗೆ ಆರ್ಥಿಕ ನೆರವು (ಸರ್ಕಾರದ ಪ್ರಸ್ತುತ ಅಧಿಸೂಚನೆಯಂತೆ) ನೇರ ನಗದು ವರ್ಗಾವಣೆ (DBT) ಮೂಲಕ ನೀಡಲಾಗುತ್ತದೆ. ಪ್ರಸ್ತುತ ಸಾಲಿನ ದರಕ್ಕೆ ಪರಿಶೀಲನೆ ಅಗತ್ಯ."
+    },
+    "eligibilityRules": {
+      "requiresLandOwnership": true,
+      "allowedLandOwnership": [
+        "owner"
+      ],
+      "allowedLandSizes": [
+        "small_marginal",
+        "medium",
+        "large",
+        "unknown"
+      ],
+      "requiredDocs": [
+        "aadhaar",
+        "rtc",
+        "fruits_id",
+        "aadhaar_bank"
+      ],
+      "optionalDocs": []
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "Must be a farmer in Karnataka cultivating notified minor millets (such as Foxtail millet, Little millet, Kodo millet, Barnyard millet, Browntop millet).",
+        "Must be registered on the Karnataka FRUITS portal with land details."
+      ],
+      "kn": [
+        "ಕರ್ನಾಟಕದ ರೈತರಾಗಿದ್ದು ಅಧಿಸೂಚಿತ ಸಿರಿಧಾನ್ಯಗಳನ್ನು (ನವಣೆ, ಸಾಮೆ, ಹಾರಕ, ಊದಲು, ಕೊರಲೆ ಇತ್ಯಾದಿ) ಬೆಳೆಯುತ್ತಿರಬೇಕು.",
+        "ಕರ್ನಾಟಕದ FRUITS ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಭೂಮಿ ವಿವರಗಳೊಂದಿಗೆ ನೋಂದಾಯಿಸಿರಬೇಕು."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Farmers not cultivating notified minor millets or without valid Karnataka land/crop survey records."
+      ],
+      "kn": [
+        "ಅಧಿಸೂಚಿತ ಸಿರಿಧಾನ್ಯಗಳನ್ನು ಬೆಳೆಯದ ರೈತರು ಅಥವಾ ಮಾನ್ಯ ಭೂಮಿ/ಬೆಳೆ ಸಮೀಕ್ಷೆ ದಾಖಲೆಗಳಿಲ್ಲದವರು."
+      ]
+    },
+    "documents": [
+      {
+        "id": "fruits_id",
+        "name": {
+          "en": "FRUITS ID",
+          "kn": "ಫ್ರೂಟ್ಸ್ (FRUITS) ಐಡಿ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "rtc",
+        "name": {
+          "en": "RTC / Pahani with Crop Survey entry",
+          "kn": "ಬೆಳೆ ಸಮೀಕ್ಷೆ ದಾಖಲಾದ ಆರ್‌ಟಿಸಿ (RTC) / ಪಹಣಿ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar_bank",
+        "name": {
+          "en": "Aadhaar-linked Bank Account",
+          "kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವ ಬ್ಯಾಂಕ್ ಖಾತೆ"
+        },
+        "type": "required"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "Register or update your farmer profile and land details on the FRUITS portal (fruits.karnataka.gov.in) through your local Raitha Samparka Kendra (RSK).",
+        "Ensure your millet crop is recorded in the Karnataka Crop Survey (Bele Samikshe) mobile app or by the village accountant.",
+        "Visit your nearest Raitha Samparka Kendra (RSK) to confirm if Raitha Siri applications are open for the current Kharif/Rabi season.",
+        "Submit the required details at RSK; officials will verify the crop survey and FRUITS ID.",
+        "Approved benefits are credited directly to your Aadhaar-linked bank account."
+      ],
+      "kn": [
+        "ನಿಮ್ಮ ಹತ್ತಿರದ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರದ (RSK) ಮೂಲಕ FRUITS ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನಿಮ್ಮ ರೈತ ಪ್ರೊಫೈಲ್ ಮತ್ತು ಭೂಮಿ ವಿವರಗಳನ್ನು ನೋಂದಾಯಿಸಿ.",
+        "ನಿಮ್ಮ ಸಿರಿಧಾನ್ಯ ಬೆಳೆಯು ಕರ್ನಾಟಕ ಬೆಳೆ ಸಮೀಕ್ಷೆಯಲ್ಲಿ ದಾಖಲಾಗಿದೆಯೇ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+        "ಪ್ರಸ್ತುತ ಹಂಗಾಮಿಗೆ ರೈತ ಸಿರಿ ಅರ್ಜಿಗಳು ತೆರೆದಿವೆಯೇ ಎಂದು ತಿಳಿಯಲು ಹತ್ತಿರದ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರಕ್ಕೆ (RSK) ಭೇಟಿ ನೀಡಿ.",
+        "ಅಗತ್ಯ ವಿವರಗಳನ್ನು RSK ನಲ್ಲಿ ಸಲ್ಲಿಸಿ; ಅಧಿಕಾರಿಗಳು ಬೆಳೆ ಸಮೀಕ್ಷೆ ಮತ್ತು FRUITS ಐಡಿಯನ್ನು ಪರಿಶೀಲಿಸುತ್ತಾರೆ.",
+        "ಅನುಮೋದನೆಯಾದ ನಂತರ ಹಣವು ನೇರವಾಗಿ ನಿಮ್ಮ ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮಾ ಆಗುತ್ತದೆ."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "Raitha Samparka Kendra (RSK)",
+        "Taluk Agriculture Office"
+      ],
+      "kn": [
+        "ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ (RSK)",
+        "ತಾಲ್ಲೂಕು ಕೃಷಿ ಕಚೇರಿ"
+      ]
+    },
+    "officialPortal": "https://raitamitra.karnataka.gov.in/",
+    "officialSourceUrl": "https://raitamitra.karnataka.gov.in/",
+    "contactInfo": {
+      "en": "Karnataka Agriculture Helpline: Verification required (contact local RSK)",
+      "kn": "ಕರ್ನಾಟಕ ಕೃಷಿ ಸಹಾಯವಾಣಿ: ಪರಿಶೀಲನೆ ಅಗತ್ಯ (ಸ್ಥಳೀಯ RSK ಸಂಪರ್ಕಿಸಿ)"
+    },
+    "commonMistakes": {
+      "en": [
+        "Not recording the millet crop in the Karnataka Crop Survey.",
+        "Missing or outdated FRUITS ID."
+      ],
+      "kn": [
+        "ಕರ್ನಾಟಕ ಬೆಳೆ ಸಮೀಕ್ಷೆಯಲ್ಲಿ ಸಿರಿಧಾನ್ಯ ಬೆಳೆಯನ್ನು ದಾಖಲಿಸದಿರುವುದು.",
+        "FRUITS ಐಡಿ ಇಲ್ಲದಿರುವುದು ಅಥವಾ ಅಪ್‌ಡೇಟ್ ಮಾಡದಿರುವುದು."
+      ]
+    },
+    "lastVerified": "2026-03-01",
+    "beneficiaryCategory": "farmer",
+    "level": "state",
+    "applicableStates": [
+      "karnataka"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "krishi-bhagya",
+    "category": "irrigation",
+    "name": {
+      "en": "Krishi Bhagya Scheme",
+      "kn": "ಕೃಷಿ ಭಾಗ್ಯ ಯೋಜನೆ"
+    },
+    "department": {
+      "en": "Department of Agriculture, Government of Karnataka",
+      "kn": "ಕೃಷಿ ಇಲಾಖೆ, ಕರ್ನಾಟಕ ಸರ್ಕಾರ"
+    },
+    "shortDescription": {
+      "en": "Subsidy for farm ponds (Krishi Honda), polythene lining, diesel/solar pump sets, and micro-irrigation.",
+      "kn": "ಕೃಷಿ ಹೊಂಡ, ಪಾಲಿಥೀನ್ ಹೊದಿಕೆ, ಪಂಪ್‌ಸೆಟ್ ಮತ್ತು ಸೂಕ್ಷ್ಮ ನೀರಾವರಿ ಘಟಕಗಳಿಗೆ ಸಬ್ಸಿಡಿ ನೀಡುವ ಯೋಜನೆ."
+    },
+    "benefits": {
+      "en": "Provides financial subsidy for rainwater harvesting structures (farm ponds / Krishi Honda), lining, pump sets, and sprinkler/drip irrigation. Subsidy percentage depends on farmer category (General vs SC/ST). Verification required for current district allocation.",
+      "kn": "ಮಳೆ ನೀರು ಕೊಯ್ಲು (ಕೃಷಿ ಹೊಂಡ), ಪಾಲಿಥೀನ್ ಲೈನಿಂಗ್, ಪಂಪ್‌ಸೆಟ್ ಮತ್ತು ತುಂತುರು/ಹನಿ ನೀರಾವರಿ ಘಟಕಗಳಿಗೆ ಸಬ್ಸಿಡಿ ನೀಡಲಾಗುತ್ತದೆ. ಸಬ್ಸಿಡಿ ಪ್ರಮಾಣವು ರೈತರ ವರ್ಗವನ್ನು ಅವಲಂಬಿಸಿರುತ್ತದೆ. ಪ್ರಸ್ತುತ ಜಿಲ್ಲಾ ಹಂಚಿಕೆಗೆ ಪರಿಶೀಲನೆ ಅಗತ್ಯ."
+    },
+    "eligibilityRules": {
+      "requiresLandOwnership": true,
+      "allowedLandOwnership": [
+        "owner"
+      ],
+      "allowedLandSizes": [
+        "small_marginal",
+        "medium",
+        "large",
+        "unknown"
+      ],
+      "requiredDocs": [
+        "aadhaar",
+        "rtc",
+        "fruits_id",
+        "aadhaar_bank"
+      ],
+      "optionalDocs": [
+        "caste_cert"
+      ]
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "Must be a landholding farmer in Karnataka (typically focused on rainfed/dryland taluks).",
+        "Must have a valid FRUITS ID and RTC/Pahani."
+      ],
+      "kn": [
+        "ಕರ್ನಾಟಕದಲ್ಲಿ ಸ್ವಂತ ಕೃಷಿ ಭೂಮಿ ಹೊಂದಿರುವ ರೈತರಾಗಿರಬೇಕು (ಮುಖ್ಯವಾಗಿ ಮಳೆಯಾಶ್ರಿತ ತಾಲ್ಲೂಕುಗಳಿಗೆ).",
+        "ಮಾನ್ಯ FRUITS ಐಡಿ ಮತ್ತು ಆರ್‌ಟಿಸಿ/ಪಹಣಿ ಹೊಂದಿರಬೇಕು."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Farmers who have already availed Krishi Honda subsidy for the same survey number previously (check local RSK rules)."
+      ],
+      "kn": [
+        "ಒಂದೇ ಸರ್ವೆ ನಂಬರ್‌ಗೆ ಈ ಹಿಂದೆ ಕೃಷಿ ಹೊಂಡ ಸಬ್ಸಿಡಿ ಪಡೆದ ರೈತರು (ಸ್ಥಳೀಯ RSK ನಿಯಮಗಳನ್ನು ಪರಿಶೀಲಿಸಿ)."
+      ]
+    },
+    "documents": [
+      {
+        "id": "fruits_id",
+        "name": {
+          "en": "FRUITS ID",
+          "kn": "ಫ್ರೂಟ್ಸ್ (FRUITS) ಐಡಿ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "rtc",
+        "name": {
+          "en": "RTC / Pahani",
+          "kn": "ಆರ್‌ಟಿಸಿ (RTC) / ಪಹಣಿ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar_bank",
+        "name": {
+          "en": "Aadhaar-linked Bank Account",
+          "kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವ ಬ್ಯಾಂಕ್ ಖಾತೆ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "caste_cert",
+        "name": {
+          "en": "Caste Certificate (for higher SC/ST subsidy)",
+          "kn": "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ (SC/ST ಹೆಚ್ಚುವರಿ ಸಬ್ಸಿಡಿಗಾಗಿ)"
+        },
+        "type": "conditional"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "Ensure you have a FRUITS ID and updated RTC/Pahani.",
+        "Visit your local Raitha Samparka Kendra (RSK) to check if Krishi Bhagya applications are open in your taluk.",
+        "Submit the application form along with your documents at the RSK.",
+        "Agriculture department officials will inspect your land for technical feasibility.",
+        "After approval and work completion (verified by geo-tagged photos), subsidy is released to your bank account."
+      ],
+      "kn": [
+        "ನಿಮ್ಮ ಬಳಿ FRUITS ಐಡಿ ಮತ್ತು ಇತ್ತೀಚಿನ ಆರ್‌ಟಿಸಿ/ಪಹಣಿ ಇರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+        "ನಿಮ್ಮ ತಾಲ್ಲೂಕಿನಲ್ಲಿ ಕೃಷಿ ಭಾಗ್ಯ ಅರ್ಜಿಗಳು ತೆರೆದಿವೆಯೇ ಎಂದು ತಿಳಿಯಲು ಸ್ಥಳೀಯ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರಕ್ಕೆ (RSK) ಭೇಟಿ ನೀಡಿ.",
+        "ದಾಖಲೆಗಳೊಂದಿಗೆ RSK ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ಕೃಷಿ ಇಲಾಖೆಯ ಅಧಿಕಾರಿಗಳು ನಿಮ್ಮ ಜಮೀನನ್ನು ಪರಿಶೀಲಿಸುತ್ತಾರೆ.",
+        "ಅನುಮೋದನೆ ಮತ್ತು ಕಾಮಗಾರಿ ಪೂರ್ಣಗೊಂಡ ನಂತರ (ಜಿಯೋ-ಟ್ಯಾಗ್ ಫೋಟೋ ಪರಿಶೀಲನೆಯ ನಂತರ) ಸಬ್ಸಿಡಿ ಹಣ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮಾ ಆಗುತ್ತದೆ."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "Raitha Samparka Kendra (RSK)",
+        "Assistant Director of Agriculture Office"
+      ],
+      "kn": [
+        "ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ (RSK)",
+        "ಸಹಾಯಕ ಕೃಷಿ ನಿರ್ದೇಶಕರ ಕಚೇರಿ"
+      ]
+    },
+    "officialPortal": "https://raitamitra.karnataka.gov.in/",
+    "officialSourceUrl": "https://raitamitra.karnataka.gov.in/",
+    "contactInfo": {
+      "en": "Contact local Raitha Samparka Kendra (RSK)",
+      "kn": "ಸ್ಥಳೀಯ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರವನ್ನು (RSK) ಸಂಪರ್ಕಿಸಿ"
+    },
+    "commonMistakes": {
+      "en": [
+        "Starting farm pond excavation before departmental inspection and work order.",
+        "Not having a FRUITS ID."
+      ],
+      "kn": [
+        "ಇಲಾಖೆಯ ಪರಿಶೀಲನೆ ಮತ್ತು ಕಾರ್ಯಾದೇಶಕ್ಕೂ ಮುನ್ನವೇ ಕೃಷಿ ಹೊಂಡ ತೋಡುವ ಕೆಲಸ ಪ್ರಾರಂಭಿಸುವುದು.",
+        "FRUITS ಐಡಿ ಇಲ್ಲದಿರುವುದು."
+      ]
+    },
+    "lastVerified": "2026-03-01",
+    "beneficiaryCategory": "farmer",
+    "level": "state",
+    "applicableStates": [
+      "karnataka"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "pmfby",
+    "category": "crop_insurance",
+    "name": {
+      "en": "PMFBY (Pradhan Mantri Fasal Bima Yojana)",
+      "kn": "ಪಿಎಂಎಫ್‌ಬಿವೈ (ಪ್ರಧಾನ ಮಂತ್ರಿ ಫಸಲ್ ಬೀಮಾ ಯೋಜನೆ)"
+    },
+    "department": {
+      "en": "Ministry of Agriculture & Farmers Welfare (Implemented via Samrakshane Portal, Karnataka)",
+      "kn": "ಕೃಷಿ ಮತ್ತು ರೈತರ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯ (ಕರ್ನಾಟಕ ಸಂರಕ್ಷಣೆ ಪೋರ್ಟಲ್ ಮೂಲಕ)"
+    },
+    "shortDescription": {
+      "en": "Crop insurance protecting farmers against crop loss due to natural calamities, pests, and diseases.",
+      "kn": "ಪ್ರಕೃತಿ ವಿಕೋಪ, ಕೀಟ ಮತ್ತು ರೋಗಗಳಿಂದ ಬೆಳೆ ನಷ್ಟವಾದಾಗ ರೈತರಿಗೆ ಆರ್ಥಿಕ ರಕ್ಷಣೆ ನೀಡುವ ಬೆಳೆ ವಿಮಾ ಯೋಜನೆ."
+    },
+    "benefits": {
+      "en": "Farmers pay a low nominal premium (typically 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops), while the remaining premium is subsidized by the government. Covers yield loss due to drought, flood, hailstorm, pests, etc.",
+      "kn": "ರೈತರು ಕಡಿಮೆ ವಿಮಾ ಕಂತನ್ನು (ಸಾಮಾನ್ಯವಾಗಿ ಮುಂಗಾರು 2%, ಹಿಂಗಾರು 1.5%, ವಾಣಿಜ್ಯ ಬೆಳೆಗಳಿಗೆ 5%) ಪಾವತಿಸಿದರೆ, ಉಳಿದ ಕಂತನ್ನು ಸರ್ಕಾರ ಭರಿಸುತ್ತದೆ. ಬರ, ಪ್ರವಾಹ, ಆಲಿಕಲ್ಲು ಮಳೆ, ಕೀಟಬಾಧೆಗಳಿಂದಾಗುವ ಬೆಳೆ ನಷ್ಟಕ್ಕೆ ಪರಿಹಾರ ಸಿಗುತ್ತದೆ."
+    },
+    "eligibilityRules": {
+      "requiresLandOwnership": false,
+      "allowedLandOwnership": [
+        "owner",
+        "tenant",
+        "sharecropper"
+      ],
+      "allowedLandSizes": [
+        "small_marginal",
+        "medium",
+        "large",
+        "unknown"
+      ],
+      "requiredDocs": [
+        "aadhaar",
+        "rtc",
+        "aadhaar_bank"
+      ],
+      "optionalDocs": [
+        "fruits_id"
+      ]
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "All farmers (landowners, tenant farmers, and sharecroppers) growing notified crops in notified areas of Karnataka.",
+        "Must enroll before the seasonal cut-off date."
+      ],
+      "kn": [
+        "ಕರ್ನಾಟಕದ ಅಧಿಸೂಚಿತ ಪ್ರದೇಶಗಳಲ್ಲಿ ಅಧಿಸೂಚಿತ ಬೆಳೆಗಳನ್ನು ಬೆಳೆಯುವ ಎಲ್ಲಾ ರೈತರು (ಭೂಮಾಲೀಕರು, ಗುತ್ತಿಗೆದಾರರು ಮತ್ತು ಪಾಲುಗಾರರು).",
+        "ಹಂಗಾಮಿನ ಕೊನೆಯ ದಿನಾಂಕದೊಳಗೆ ನೋಂದಾಯಿಸಿಕೊಳ್ಳಬೇಕು."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Landless agricultural laborers not cultivating any crop.",
+        "Crops not notified for that specific taluk/hobli."
+      ],
+      "kn": [
+        "ಯಾವುದೇ ಬೆಳೆ ಬೆಳೆಯದ ಭೂರಹಿತ ಕೃಷಿ ಕಾರ್ಮಿಕರು.",
+        "ಆ ನಿರ್ದಿಷ್ಟ ತಾಲ್ಲೂಕು/ಹೋಬಳಿಗೆ ಅಧಿಸೂಚಿತವಾಗದ ಬೆಳೆಗಳು."
+      ]
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "rtc",
+        "name": {
+          "en": "RTC / Pahani (or valid lease/tenancy agreement)",
+          "kn": "ಆರ್‌ಟಿಸಿ / ಪಹಣಿ (ಅಥವಾ ಗುತ್ತಿಗೆ ಒಪ್ಪಂದ)"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar_bank",
+        "name": {
+          "en": "Bank Account Passbook (Aadhaar-linked)",
+          "kn": "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ (ಆಧಾರ್ ಲಿಂಕ್)"
+        },
+        "type": "required"
+      },
+      {
+        "id": "fruits_id",
+        "name": {
+          "en": "FRUITS ID",
+          "kn": "ಫ್ರೂಟ್ಸ್ (FRUITS) ಐಡಿ"
+        },
+        "type": "conditional"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "Check the notified crops and cut-off dates for your district on the Karnataka Samrakshane portal (samrakshane.karnataka.gov.in).",
+        "If you have a crop loan, your bank usually enrolls you (confirm with your bank if you want to opt in/out).",
+        "Non-loanee farmers can apply via Samrakshane portal, Grama One, Common Service Centres (CSC), or participating banks.",
+        "Keep your application receipt safe.",
+        "In case of localized crop loss, report within 72 hours via the Crop Insurance app or helpline."
+      ],
+      "kn": [
+        "ಕರ್ನಾಟಕ ಸಂರಕ್ಷಣೆ ಪೋರ್ಟಲ್ (samrakshane.karnataka.gov.in) ನಲ್ಲಿ ನಿಮ್ಮ ಜಿಲ್ಲೆಯ ಅಧಿಸೂಚಿತ ಬೆಳೆಗಳು ಮತ್ತು ಕೊನೆಯ ದಿನಾಂಕವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+        "ನೀವು ಬೆಳೆ ಸಾಲ ಪಡೆದಿದ್ದರೆ, ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಸಾಮಾನ್ಯವಾಗಿ ವಿಮೆ ಮಾಡಿಸುತ್ತದೆ (ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ).",
+        "ಸಾಲ ಪಡೆಯದ ರೈತರು ಸಂರಕ್ಷಣೆ ಪೋರ್ಟಲ್, ಗ್ರಾಮ ಒನ್, CSC ಕೇಂದ್ರ ಅಥವಾ ಬ್ಯಾಂಕ್‌ಗಳ ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು.",
+        "ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ ರಸೀದಿಯನ್ನು ಸುರಕ್ಷಿತವಾಗಿಡಿ.",
+        "ಬೆಳೆ ನಷ್ಟವಾದರೆ 72 ಗಂಟೆಗಳ ಒಳಗೆ ಬೆಳೆ ವಿಮಾ ಆ್ಯಪ್ ಅಥವಾ ಸಹಾಯವಾಣಿ ಮೂಲಕ ದೂರು ನೀಡಿ."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "Grama One Centre",
+        "Common Service Centre (CSC)",
+        "Primary Agricultural Credit Society (PACS) / Banks"
+      ],
+      "kn": [
+        "ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರ",
+        "ಸಾಮಾನ್ಯ ಸೇವಾ ಕೇಂದ್ರ (CSC)",
+        "ಪ್ರಾಥಮಿಕ ಕೃಷಿ ಪತ್ತಿನ ಸಹಕಾರ ಸಂಘ (PACS) / ಬ್ಯಾಂಕ್‌ಗಳು"
+      ]
+    },
+    "officialPortal": "https://samrakshane.karnataka.gov.in/",
+    "officialSourceUrl": "https://pmfby.gov.in/",
+    "contactInfo": {
+      "en": "PMFBY National Helpline: 14447",
+      "kn": "ಪಿಎಂಎಫ್‌ಬಿವೈ ರಾಷ್ಟ್ರೀಯ ಸಹಾಯವಾಣಿ: 14447"
+    },
+    "commonMistakes": {
+      "en": [
+        "Missing the seasonal enrollment cut-off date.",
+        "Not reporting localized crop damage within 72 hours.",
+        "Selecting the wrong crop or survey number during enrollment."
+      ],
+      "kn": [
+        "ಹಂಗಾಮಿನ ನೋಂದಣಿ ಕೊನೆಯ ದಿನಾಂಕವನ್ನು ತಪ್ಪಿಸುವುದು.",
+        "ಬೆಳೆ ನಷ್ಟವಾದ 72 ಗಂಟೆಗಳ ಒಳಗೆ ಮಾಹಿತಿ ನೀಡದಿರುವುದು.",
+        "ನೋಂದಣಿ ಸಮಯದಲ್ಲಿ ತಪ್ಪು ಬೆಳೆ ಅಥವಾ ಸರ್ವೆ ನಂಬರ್ ಆಯ್ಕೆ ಮಾಡುವುದು."
+      ]
+    },
+    "lastVerified": "2026-03-01",
+    "beneficiaryCategory": "farmer",
+    "level": "central",
+    "applicableStates": [
+      "all_india"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "farm-mechanization",
+    "category": "equipment_subsidy",
+    "name": {
+      "en": "Karnataka Farm Mechanization Subsidy",
+      "kn": "ಕರ್ನಾಟಕ ಕೃಷಿ ಯಾಂತ್ರೀಕರಣ ಸಬ್ಸಿಡಿ ಯೋಜನೆ"
+    },
+    "department": {
+      "en": "Department of Agriculture, Government of Karnataka",
+      "kn": "ಕೃಷಿ ಇಲಾಖೆ, ಕರ್ನಾಟಕ ಸರ್ಕಾರ"
+    },
+    "shortDescription": {
+      "en": "Subsidy for purchasing agricultural machinery such as power tillers, tractors, sprayers, and harvesters.",
+      "kn": "ಪವರ್ ಟಿಲ್ಲರ್, ಟ್ರ್ಯಾಕ್ಟರ್, ಸ್ಪ್ರೇಯರ್ ಮತ್ತು ಕೊಯ್ಲು ಯಂತ್ರಗಳಂತಹ ಕೃಷಿ ಉಪಕರಣಗಳನ್ನು ಖರೀದಿಸಲು ಸಬ್ಸಿಡಿ."
+    },
+    "benefits": {
+      "en": "Provides financial subsidy on approved farm machinery and implements. Subsidy rates vary by equipment type and farmer category (typically higher for SC/ST and small/marginal farmers). Verification required for current year rates.",
+      "kn": "ಅನುಮೋದಿತ ಕೃಷಿ ಯಂತ್ರೋಪಕರಣಗಳ ಖರೀದಿಗೆ ಸಬ್ಸಿಡಿ ನೀಡಲಾಗುತ್ತದೆ. ಸಬ್ಸಿಡಿ ದರವು ಉಪಕರಣದ ವಿಧ ಮತ್ತು ರೈತರ ವರ್ಗವನ್ನು (SC/ST ಮತ್ತು ಸಣ್ಣ ರೈತರಿಗೆ ಹೆಚ್ಚು) ಅವಲಂಬಿಸಿರುತ್ತದೆ. ಪ್ರಸ್ತುತ ಸಾಲಿನ ದರಗಳಿಗೆ ಪರಿಶೀಲನೆ ಅಗತ್ಯ."
+    },
+    "eligibilityRules": {
+      "requiresLandOwnership": true,
+      "allowedLandOwnership": [
+        "owner"
+      ],
+      "allowedLandSizes": [
+        "small_marginal",
+        "medium",
+        "large",
+        "unknown"
+      ],
+      "requiredDocs": [
+        "aadhaar",
+        "rtc",
+        "fruits_id",
+        "aadhaar_bank"
+      ],
+      "optionalDocs": [
+        "caste_cert"
+      ]
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "Must be a landholding farmer in Karnataka with a valid FRUITS ID.",
+        "Must not have availed subsidy for the same equipment within the restricted period."
+      ],
+      "kn": [
+        "ಕರ್ನಾಟಕದಲ್ಲಿ ಸ್ವಂತ ಕೃಷಿ ಭೂಮಿ ಮತ್ತು ಮಾನ್ಯ FRUITS ಐಡಿ ಹೊಂದಿರುವ ರೈತರಾಗಿರಬೇಕು.",
+        "ನಿಗದಿತ ಅವಧಿಯೊಳಗೆ ಅದೇ ಉಪಕರಣಕ್ಕೆ ಈಗಾಗಲೇ ಸಬ್ಸಿಡಿ ಪಡೆದಿರಬಾರದು."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Landless workers and farmers without valid RTC/FRUITS ID."
+      ],
+      "kn": [
+        "ಭೂರಹಿತ ಕಾರ್ಮಿಕರು ಮತ್ತು ಮಾನ್ಯ ಆರ್‌ಟಿಸಿ/FRUITS ಐಡಿ ಇಲ್ಲದ ರೈತರು."
+      ]
+    },
+    "documents": [
+      {
+        "id": "fruits_id",
+        "name": {
+          "en": "FRUITS ID",
+          "kn": "ಫ್ರೂಟ್ಸ್ (FRUITS) ಐಡಿ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "rtc",
+        "name": {
+          "en": "RTC / Pahani",
+          "kn": "ಆರ್‌ಟಿಸಿ (RTC) / ಪಹಣಿ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar_bank",
+        "name": {
+          "en": "Aadhaar-linked Bank Account",
+          "kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವ ಬ್ಯಾಂಕ್ ಖಾತೆ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "caste_cert",
+        "name": {
+          "en": "Caste Certificate (for SC/ST subsidy)",
+          "kn": "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ (SC/ST ಸಬ್ಸಿಡಿಗಾಗಿ)"
+        },
+        "type": "conditional"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "Ensure your FRUITS ID is active and updated.",
+        "Visit your local Raitha Samparka Kendra (RSK) or apply through the Karnataka K-KISAN portal when applications are invited.",
+        "Select the approved machinery/dealer from the department's empanelled list.",
+        "Wait for the work order / approval letter from the Agriculture Department before purchasing.",
+        "Submit the invoice and undergo physical verification of the equipment to receive the subsidy via DBT."
+      ],
+      "kn": [
+        "ನಿಮ್ಮ FRUITS ಐಡಿ ಸಕ್ರಿಯವಾಗಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+        "ಅರ್ಜಿ ಆಹ್ವಾನಿಸಿದಾಗ ಹತ್ತಿರದ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರಕ್ಕೆ (RSK) ಭೇಟಿ ನೀಡಿ ಅಥವಾ K-KISAN ಪೋರ್ಟಲ್ ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ಇಲಾಖೆಯಿಂದ ಅನುಮೋದಿತಗೊಂಡ ಯಂತ್ರೋಪಕರಣ/ಡೀಲರ್ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+        "ಖರೀದಿಸುವ ಮೊದಲು ಕೃಷಿ ಇಲಾಖೆಯಿಂದ ಅನುಮೋದನೆ ಪತ್ರ (Work Order) ಬರುವವರೆಗೆ ಕಾಯಿರಿ.",
+        "ಬಿಲ್ ಸಲ್ಲಿಸಿ ಮತ್ತು ಯಂತ್ರದ ಭೌತಿಕ ಪರಿಶೀಲನೆಯ ನಂತರ ಸಬ್ಸಿಡಿ ಹಣ DBT ಮೂಲಕ ಖಾತೆಗೆ ಜಮಾ ಆಗುತ್ತದೆ."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "Raitha Samparka Kendra (RSK)",
+        "Taluk Agriculture Office"
+      ],
+      "kn": [
+        "ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ (RSK)",
+        "ತಾಲ್ಲೂಕು ಕೃಷಿ ಕಚೇರಿ"
+      ]
+    },
+    "officialPortal": "https://kkisan.karnataka.gov.in/",
+    "officialSourceUrl": "https://raitamitra.karnataka.gov.in/",
+    "contactInfo": {
+      "en": "Contact local Raitha Samparka Kendra (RSK)",
+      "kn": "ಸ್ಥಳೀಯ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರವನ್ನು (RSK) ಸಂಪರ್ಕಿಸಿ"
+    },
+    "commonMistakes": {
+      "en": [
+        "Purchasing machinery before receiving official department approval.",
+        "Buying from non-empanelled dealers."
+      ],
+      "kn": [
+        "ಇಲಾಖೆಯ ಅಧಿಕೃತ ಅನುಮೋದನೆ ಪಡೆಯುವ ಮೊದಲೇ ಯಂತ್ರವನ್ನು ಖರೀದಿಸುವುದು.",
+        "ಇಲಾಖೆಯಿಂದ ಅನುಮೋದಿತವಾಗದ ಡೀಲರ್‌ಗಳಿಂದ ಖರೀದಿಸುವುದು."
+      ]
+    },
+    "lastVerified": "2026-03-01",
+    "beneficiaryCategory": "farmer",
+    "level": "state",
+    "applicableStates": [
+      "karnataka"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "kcc",
+    "category": "loans",
+    "name": {
+      "en": "Kisan Credit Card (KCC)",
+      "kn": "ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ (KCC)"
+    },
+    "department": {
+      "en": "Department of Financial Services / NABARD / Commercial & Cooperative Banks",
+      "kn": "ಹಣಕಾಸು ಸೇವೆಗಳ ಇಲಾಖೆ / ನಬಾರ್ಡ್ / ವಾಣಿಜ್ಯ ಮತ್ತು ಸಹಕಾರಿ ಬ್ಯಾಂಕ್‌ಗಳು"
+    },
+    "shortDescription": {
+      "en": "Timely and affordable short-term agricultural credit for crops, seeds, fertilizers, and allied activities.",
+      "kn": "ಬೆಳೆ, ಬೀಜ, ಗೊಬ್ಬರ ಮತ್ತು ಕೃಷಿ ಚಟುವಟಿಕೆಗಳಿಗೆ ಕಡಿಮೆ ಬಡ್ಡಿದರದಲ್ಲಿ ಸಕಾಲಿಕ ಕೃಷಿ ಸಾಲ ಸೌಲಭ್ಯ."
+    },
+    "benefits": {
+      "en": "Provides flexible short-term crop loans and working capital at subsidized interest rates (with interest subvention for prompt repayment as per RBI/Govt. norms).",
+      "kn": "ಕಡಿಮೆ ಬಡ್ಡಿದರದಲ್ಲಿ ಬೆಳೆ ಸಾಲ ಮತ್ತು ಕೃಷಿ ಬಂಡವಾಳವನ್ನು ಒದಗಿಸುತ್ತದೆ (ಸಕಾಲದಲ್ಲಿ ಮರುಪಾವತಿ ಮಾಡಿದರೆ ಬಡ್ಡಿ ರಿಯಾಯಿತಿ ಸೌಲಭ್ಯ ಲಭ್ಯ)."
+    },
+    "eligibilityRules": {
+      "requiresLandOwnership": false,
+      "allowedLandOwnership": [
+        "owner",
+        "tenant",
+        "sharecropper"
+      ],
+      "allowedLandSizes": [
+        "small_marginal",
+        "medium",
+        "large",
+        "unknown"
+      ],
+      "requiredDocs": [
+        "aadhaar",
+        "rtc",
+        "aadhaar_bank"
+      ],
+      "optionalDocs": []
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "All farmers (individual or joint cultivators), tenant farmers, oral lessees, and sharecroppers.",
+        "Self Help Groups (SHGs) or Joint Liability Groups (JLGs) of farmers."
+      ],
+      "kn": [
+        "ಎಲ್ಲಾ ರೈತರು (ವೈಯಕ್ತಿಕ ಅಥವಾ ಜಂಟಿ ಸಾಗುವಳಿದಾರರು), ಗುತ್ತಿಗೆ ರೈತರು ಮತ್ತು ಪಾಲುಗಾರರು.",
+        "ರೈತರ ಸ್ವ-ಸಹಾಯ ಗುಂಪುಗಳು (SHG) ಅಥವಾ ಜಂಟಿ ಬಾಧ್ಯತಾ ಗುಂಪುಗಳು (JLG)."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Applicants with unresolved loan defaults (NPAs) with banks may face rejection."
+      ],
+      "kn": [
+        "ಬ್ಯಾಂಕ್‌ಗಳಲ್ಲಿ ಹಳೆಯ ಸಾಲ ಬಾಕಿ (NPA) ಇರುವ ಅರ್ಜಿದಾರರಿಗೆ ಸಾಲ ಸಿಗದಿರಬಹುದು."
+      ]
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "rtc",
+        "name": {
+          "en": "RTC / Pahani (or tenancy proof)",
+          "kn": "ಆರ್‌ಟಿಸಿ / ಪಹಣಿ (ಅಥವಾ ಗುತ್ತಿಗೆ ದಾಖಲೆ)"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar_bank",
+        "name": {
+          "en": "Bank Account Details",
+          "kn": "ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರಗಳು"
+        },
+        "type": "required"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "Visit your nearest Public Sector Bank, Regional Rural Bank (Karnataka Gramin Bank / KVGB), or Cooperative Bank (DCCB / PACS).",
+        "Ask the branch manager or agricultural officer for the Kisan Credit Card (KCC) application form.",
+        "Submit the filled form along with Aadhaar, PAN (if available), land/cultivation records, and passport-size photos.",
+        "The bank verifies your land records and credit history.",
+        "Once approved, your KCC limit is sanctioned and a RuPay KCC card is issued."
+      ],
+      "kn": [
+        "ನಿಮ್ಮ ಹತ್ತಿರದ ರಾಷ್ಟ್ರೀಕೃತ ಬ್ಯಾಂಕ್, ಗ್ರಾಮೀಣ ಬ್ಯಾಂಕ್ ಅಥವಾ ಸಹಕಾರಿ ಬ್ಯಾಂಕ್ (PACS/DCCB) ಗೆ ಭೇಟಿ ನೀಡಿ.",
+        "ಬ್ಯಾಂಕ್ ವ್ಯವಸ್ಥಾಪಕರು ಅಥವಾ ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ (KCC) ಅರ್ಜಿ ನಮೂನೆಗಾಗಿ ಕೇಳಿ.",
+        "ಭರ್ತಿ ಮಾಡಿದ ಅರ್ಜಿಯೊಂದಿಗೆ ಆಧಾರ್, ಭೂಮಿ/ಸಾಗುವಳಿ ದಾಖಲೆಗಳು ಮತ್ತು ಫೋಟೋಗಳನ್ನು ಸಲ್ಲಿಸಿ.",
+        "ಬ್ಯಾಂಕ್ ನಿಮ್ಮ ಭೂ ದಾಖಲೆಗಳು ಮತ್ತು ಸಾಲದ ಇತಿಹಾಸವನ್ನು ಪರಿಶೀಲಿಸುತ್ತದೆ.",
+        "ಅನುಮೋದನೆಯಾದ ನಂತರ KCC ಸಾಲದ ಮಿತಿ ಮಂಜೂರಾಗುತ್ತದೆ ಮತ್ತು RuPay KCC ಕಾರ್ಡ್ ನೀಡಲಾಗುತ್ತದೆ."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "Nearest Nationalized Bank",
+        "Karnataka Gramin Bank / KVGB",
+        "Primary Agricultural Credit Society (PACS)"
+      ],
+      "kn": [
+        "ಹತ್ತಿರದ ರಾಷ್ಟ್ರೀಕೃತ ಬ್ಯಾಂಕ್",
+        "ಕರ್ನಾಟಕ ಗ್ರಾಮೀಣ ಬ್ಯಾಂಕ್",
+        "ಪ್ರಾಥಮಿಕ ಕೃಷಿ ಪತ್ತಿನ ಸಹಕಾರ ಸಂಘ (PACS)"
+      ]
+    },
+    "officialPortal": "https://www.myscheme.gov.in/schemes/kcc",
+    "officialSourceUrl": "https://www.nabard.org/",
+    "contactInfo": {
+      "en": "Contact your nearest bank branch or PACS",
+      "kn": "ನಿಮ್ಮ ಹತ್ತಿರದ ಬ್ಯಾಂಕ್ ಶಾಖೆ ಅಥವಾ PACS ಅನ್ನು ಸಂಪರ್ಕಿಸಿ"
+    },
+    "commonMistakes": {
+      "en": [
+        "Applying without updated RTC/Pahani or tenancy proof.",
+        "Not repaying the crop loan on time, which loses the interest subvention benefit."
+      ],
+      "kn": [
+        "ಇತ್ತೀಚಿನ ಪಹಣಿ ಅಥವಾ ಗುತ್ತಿಗೆ ದಾಖಲೆಗಳಿಲ್ಲದೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು.",
+        "ಬೆಳೆ ಸಾಲವನ್ನು ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಮರುಪಾವತಿಸದಿರುವುದು (ಇದರಿಂದ ಬಡ್ಡಿ ರಿಯಾಯಿತಿ ನಷ್ಟವಾಗುತ್ತದೆ)."
+      ]
+    },
+    "lastVerified": "2026-03-01",
+    "beneficiaryCategory": "farmer",
+    "level": "central",
+    "applicableStates": [
+      "all_india"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "pm-kusum",
+    "category": "irrigation",
+    "name": {
+      "en": "PM-KUSUM (Solar Agriculture Pump Scheme)",
+      "kn": "ಪಿಎಂ-ಕುಸುಮ್ (ಸೌರ ಕೃಷಿ ಪಂಪ್ ಯೋಜನೆ)"
+    },
+    "department": {
+      "en": "Ministry of New & Renewable Energy / KREDL Karnataka",
+      "kn": "ಹೊಸ ಮತ್ತು ನವೀಕರಿಸಬಹುದಾದ ಇಂಧನ ಸಚಿವಾಲಯ / ಕ್ರೆಡ್ಲ್ (KREDL) ಕರ್ನಾಟಕ"
+    },
+    "shortDescription": {
+      "en": "Subsidy for installing standalone solar-powered irrigation pumps on agricultural land.",
+      "kn": "ಕೃಷಿ ಭೂಮಿಯಲ್ಲಿ ಸೌರಶಕ್ತಿ ಚಾಲಿತ ನೀರಾವರಿ ಪಂಪ್‌ಗಳನ್ನು ಅಳವಡಿಸಲು ಸಬ್ಸಿಡಿ ಯೋಜನೆ."
+    },
+    "benefits": {
+      "en": "Provides central and state government subsidy for installing standalone solar agriculture pumps (typically 3 HP to 7.5 HP). Verification required for current state share.",
+      "kn": "ಸೌರಶಕ್ತಿ ಚಾಲಿತ ಕೃಷಿ ಪಂಪ್‌ಗಳನ್ನು ಅಳವಡಿಸಲು ಕೇಂದ್ರ ಮತ್ತು ರಾಜ್ಯ ಸರ್ಕಾರದಿಂದ ಸಬ್ಸಿಡಿ ನೀಡಲಾಗುತ್ತದೆ. ಪ್ರಸ್ತುತ ರಾಜ್ಯದ ಪಾಲಿನ ದರಕ್ಕೆ ಪರಿಶೀಲನೆ ಅಗತ್ಯ."
+    },
+    "eligibilityRules": {
+      "requiresLandOwnership": true,
+      "allowedLandOwnership": [
+        "owner"
+      ],
+      "allowedLandSizes": [
+        "small_marginal",
+        "medium",
+        "large",
+        "unknown"
+      ],
+      "requiredDocs": [
+        "aadhaar",
+        "rtc",
+        "aadhaar_bank"
+      ],
+      "optionalDocs": [
+        "fruits_id"
+      ]
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "Must be an individual farmer with cultivable agricultural land and a reliable water source.",
+        "Land must not already have a grid-connected free agricultural power connection (check KREDL/ESCOM rules)."
+      ],
+      "kn": [
+        "ಸಾಗುವಳಿ ಕೃಷಿ ಭೂಮಿ ಮತ್ತು ನೀರಿನ ಮೂಲವನ್ನು ಹೊಂದಿರುವ ರೈತರಾಗಿರಬೇಕು.",
+        "ಜಮೀನಿಗೆ ಈಗಾಗಲೇ ಗ್ರಿಡ್-ಸಂಪರ್ಕಿತ ಉಚಿತ ವಿದ್ಯುತ್ ಸಂಪರ್ಕ ಇರಬಾರದು (KREDL/ESCOM ನಿಯಮಗಳನ್ನು ಪರಿಶೀಲಿಸಿ)."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Landless workers and farmers without valid RTC/Pahani."
+      ],
+      "kn": [
+        "ಭೂರಹಿತ ಕಾರ್ಮಿಕರು ಮತ್ತು ಮಾನ್ಯ ಆರ್‌ಟಿಸಿ/ಪಹಣಿ ಇಲ್ಲದ ರೈತರು."
+      ]
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "rtc",
+        "name": {
+          "en": "RTC / Pahani",
+          "kn": "ಆರ್‌ಟಿಸಿ (RTC) / ಪಹಣಿ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar_bank",
+        "name": {
+          "en": "Aadhaar-linked Bank Account",
+          "kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವ ಬ್ಯಾಂಕ್ ಖಾತೆ"
+        },
+        "type": "required"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "Check the official KREDL (Karnataka Renewable Energy Development Ltd) or PM-KUSUM portal for open applications.",
+        "Submit your Aadhaar, RTC/Pahani, and water source details.",
+        "Wait for technical feasibility verification by ESCOM/KREDL officials.",
+        "Pay the farmer's beneficiary share to the approved vendor.",
+        "Solar pump is installed and verified."
+      ],
+      "kn": [
+        "ಅರ್ಜಿಗಳು ತೆರೆದಿವೆಯೇ ಎಂದು KREDL ಅಥವಾ PM-KUSUM ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",
+        "ನಿಮ್ಮ ಆಧಾರ್, ಆರ್‌ಟಿಸಿ/ಪಹಣಿ ಮತ್ತು ನೀರಿನ ಮೂಲದ ವಿವರಗಳನ್ನು ಸಲ್ಲಿಸಿ.",
+        "ESCOM/KREDL ಅಧಿಕಾರಿಗಳಿಂದ ತಾಂತ್ರಿಕ ಪರಿಶೀಲನೆಗೆ ಕಾಯಿರಿ.",
+        "ಅನುಮೋದಿತ ವೆಂಡರ್‌ಗೆ ರೈತರ ವಂತಿಗೆ ಪಾವತಿಸಿ.",
+        "ಸೌರ ಪಂಪ್ ಅಳವಡಿಸಿ ಪರಿಶೀಲಿಸಲಾಗುತ್ತದೆ."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "Local ESCOM Office",
+        "Raitha Samparka Kendra (RSK)"
+      ],
+      "kn": [
+        "ಸ್ಥಳೀಯ ಎಸ್ಕಾಂ (ESCOM) ಕಚೇರಿ",
+        "ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ (RSK)"
+      ]
+    },
+    "officialPortal": "https://pmkusum.mnre.gov.in/",
+    "officialSourceUrl": "https://kredl.karnataka.gov.in/",
+    "contactInfo": {
+      "en": "PM-KUSUM Helpline: 1800-180-3333",
+      "kn": "ಪಿಎಂ-ಕುಸುಮ್ ಸಹಾಯವಾಣಿ: 1800-180-3333"
+    },
+    "commonMistakes": {
+      "en": [
+        "Applying through unauthorized private agents.",
+        "Not checking ESCOM feasibility first."
+      ],
+      "kn": [
+        "ಅನಧಿಕೃತ ಏಜೆಂಟ್‌ಗಳ ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು.",
+        "ಮೊದಲು ESCOM ತಾಂತ್ರಿಕ ಸಾಧ್ಯತೆ ಪರಿಶೀಲಿಸದಿರುವುದು."
+      ]
+    },
+    "lastVerified": "2026-03-01",
+    "beneficiaryCategory": "farmer",
+    "level": "central",
+    "applicableStates": [
+      "all_india"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "ganga-kalyana",
+    "category": "irrigation",
+    "name": {
+      "en": "Karnataka Ganga Kalyana Scheme",
+      "kn": "ಕರ್ನಾಟಕ ಗಂಗಾ ಕಲ್ಯಾಣ ಯೋಜನೆ"
+    },
+    "department": {
+      "en": "Karnataka Backward Classes / SC / ST Development Corporations",
+      "kn": "ಕರ್ನಾಟಕ ಹಿಂದುಳಿದ ವರ್ಗಗಳ / SC / ST ಅಭಿವೃದ್ಧಿ ನಿಗಮಗಳು"
+    },
+    "shortDescription": {
+      "en": "Borewell drilling, pump set, and electrification support for small and marginal farmers from eligible categories.",
+      "kn": "ಅರ್ಹ ವರ್ಗಗಳ ಸಣ್ಣ ಮತ್ತು ಅತಿ ಸಣ್ಣ ರೈತರಿಗೆ ಕೊಳವೆ ಬಾವಿ, ಪಂಪ್‌ಸೆಟ್ ಮತ್ತು ವಿದ್ಯುದ್ದೀಕರಣ ನೆರವು."
+    },
+    "benefits": {
+      "en": "Provides financial assistance/subsidy for drilling borewells or open wells, pump sets, and accessories for small and marginal farmers.",
+      "kn": "ಸಣ್ಣ ಮತ್ತು ಅತಿ ಸಣ್ಣ ರೈತರಿಗೆ ಕೊಳವೆ ಬಾವಿ ಕೊರೆಸಲು, ಪಂಪ್‌ಸೆಟ್ ಮತ್ತು ಪರಿಕರಗಳಿಗೆ ಆರ್ಥಿಕ ನೆರವು/ಸಬ್ಸಿಡಿ ನೀಡಲಾಗುತ್ತದೆ."
+    },
+    "eligibilityRules": {
+      "requiresLandOwnership": true,
+      "allowedLandOwnership": [
+        "owner"
+      ],
+      "allowedLandSizes": [
+        "small_marginal"
+      ],
+      "requiredDocs": [
+        "aadhaar",
+        "rtc",
+        "caste_cert",
+        "income_cert",
+        "aadhaar_bank"
+      ],
+      "optionalDocs": [
+        "fruits_id"
+      ]
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "Must be a small or marginal farmer (up to 2 hectares / 5 acres as per corporation norms).",
+        "Must belong to eligible SC/ST/OBC/Minority communities with valid Caste and Income certificates."
+      ],
+      "kn": [
+        "ಸಣ್ಣ ಅಥವಾ ಅತಿ ಸಣ್ಣ ರೈತರಾಗಿರಬೇಕು (2 ಹೆಕ್ಟೇರ್‌ವರೆಗೆ).",
+        "ಅರ್ಹ SC/ST/OBC/ಅಲ್ಪಸಂಖ್ಯಾತ ಸಮುದಾಯಕ್ಕೆ ಸೇರಿದ್ದು ಮಾನ್ಯ ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಹೊಂದಿರಬೇಕು."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Medium and large farmers (above 2 hectares).",
+        "Farmers without valid caste and income certificates."
+      ],
+      "kn": [
+        "ಮಧ್ಯಮ ಮತ್ತು ದೊಡ್ಡ ರೈತರು (2 ಹೆಕ್ಟೇರ್‌ಗಿಂತ ಹೆಚ್ಚು).",
+        "ಮಾನ್ಯ ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಇಲ್ಲದವರು."
+      ]
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "rtc",
+        "name": {
+          "en": "RTC / Pahani",
+          "kn": "ಆರ್‌ಟಿಸಿ (RTC) / ಪಹಣಿ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "caste_cert",
+        "name": {
+          "en": "Caste Certificate",
+          "kn": "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "income_cert",
+        "name": {
+          "en": "Income Certificate",
+          "kn": "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar_bank",
+        "name": {
+          "en": "Aadhaar-linked Bank Account",
+          "kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವ ಬ್ಯಾಂಕ್ ಖಾತೆ"
+        },
+        "type": "required"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "Apply online via the Seva Sindhu portal (sevasindhu.karnataka.gov.in) when notifications are released.",
+        "Upload your Caste Certificate, Income Certificate, RTC/Pahani, and Aadhaar.",
+        "District selection committee verifies applications and conducts groundwater survey.",
+        "Selected beneficiaries receive borewell drilling and pump set installation through the corporation."
+      ],
+      "kn": [
+        "ಅಧಿಸೂಚನೆ ಹೊರಡಿಸಿದಾಗ ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್ (sevasindhu.karnataka.gov.in) ಮೂಲಕ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ನಿಮ್ಮ ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ, ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ, ಆರ್‌ಟಿಸಿ ಮತ್ತು ಆಧಾರ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.",
+        "ಜಿಲ್ಲಾ ಆಯ್ಕೆ ಸಮಿತಿಯು ಅರ್ಜಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ಅಂತರ್ಜಲ ಸಮೀಕ್ಷೆ ನಡೆಸುತ್ತದೆ.",
+        "ಆಯ್ಕೆಯಾದ ಫಲಾನುಭವಿಗಳಿಗೆ ನಿಗಮದ ಮೂಲಕ ಕೊಳವೆ ಬಾವಿ ಮತ್ತು ಪಂಪ್‌ಸೆಟ್ ಅಳವಡಿಸಲಾಗುತ್ತದೆ."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "Grama One Centre",
+        "Karnataka One",
+        "District Development Corporation Office"
+      ],
+      "kn": [
+        "ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರ",
+        "ಕರ್ನಾಟಕ ಒನ್",
+        "ಜಿಲ್ಲಾ ಅಭಿವೃದ್ಧಿ ನಿಗಮ ಕಚೇರಿ"
+      ]
+    },
+    "officialPortal": "https://sevasindhu.karnataka.gov.in/",
+    "officialSourceUrl": "https://sevasindhu.karnataka.gov.in/",
+    "contactInfo": {
+      "en": "Contact District Backward Classes / SC / ST Development Corporation",
+      "kn": "ಜಿಲ್ಲಾ ಹಿಂದುಳಿದ ವರ್ಗಗಳ / SC / ST ಅಭಿವೃದ್ಧಿ ನಿಗಮವನ್ನು ಸಂಪರ್ಕಿಸಿ"
+    },
+    "commonMistakes": {
+      "en": [
+        "Submitting expired income/caste certificates.",
+        "Missing the Seva Sindhu application deadline."
+      ],
+      "kn": [
+        "ಅವಧಿ ಮುಗಿದ ಆದಾಯ/ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ ಸಲ್ಲಿಸುವುದು.",
+        "ಸೇವಾ ಸಿಂಧು ಅರ್ಜಿ ಕೊನೆಯ ದಿನಾಂಕ ತಪ್ಪಿಸುವುದು."
+      ]
+    },
+    "lastVerified": "2026-03-01",
+    "beneficiaryCategory": "farmer",
+    "level": "state",
+    "applicableStates": [
+      "karnataka"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "krishi-yantra-dhare",
+    "category": "equipment_subsidy",
+    "name": {
+      "en": "Karnataka Krishi Yantra Dhare (Custom Hiring Centres)",
+      "kn": "ಕರ್ನಾಟಕ ಕೃಷಿ ಯಂತ್ರ ಧಾರೆ (ಬಾಡಿಗೆ ಆಧಾರಿತ ಸೇವಾ ಕೇಂದ್ರ)"
+    },
+    "department": {
+      "en": "Department of Agriculture, Government of Karnataka",
+      "kn": "ಕೃಷಿ ಇಲಾಖೆ, ಕರ್ನಾಟಕ ಸರ್ಕಾರ"
+    },
+    "shortDescription": {
+      "en": "Affordable rental of tractors, harvesters, and farm machinery for small, tenant, and sharecropper farmers.",
+      "kn": "ಸಣ್ಣ, ಗುತ್ತಿಗೆ ಮತ್ತು ಪಾಲುಗಾರ ರೈತರಿಗೆ ಕಡಿಮೆ ಬಾಡಿಗೆ ದರದಲ್ಲಿ ಟ್ರ್ಯಾಕ್ಟರ್, ಕೊಯ್ಲು ಯಂತ್ರ ಮತ್ತು ಕೃಷಿ ಉಪಕರಣಗಳ ಸೇವೆ."
+    },
+    "benefits": {
+      "en": "Allows farmers who cannot afford to buy heavy machinery to rent tractors, rotavators, and harvesters at government-regulated subsidized hourly rates.",
+      "kn": "ದುಬಾರಿ ಯಂತ್ರಗಳನ್ನು ಖರೀದಿಸಲು ಸಾಧ್ಯವಾಗದ ರೈತರಿಗೆ ಸರ್ಕಾರ ನಿಗದಿಪಡಿಸಿದ ಕಡಿಮೆ ಬಾಡಿಗೆ ದರದಲ್ಲಿ ಟ್ರ್ಯಾಕ್ಟರ್, ರೋಟವೇಟರ್ ಮತ್ತು ಕೊಯ್ಲು ಯಂತ್ರಗಳು ಲಭ್ಯವಾಗುತ್ತವೆ."
+    },
+    "eligibilityRules": {
+      "requiresLandOwnership": false,
+      "allowedLandOwnership": [
+        "owner",
+        "tenant",
+        "sharecropper"
+      ],
+      "allowedLandSizes": [
+        "small_marginal",
+        "medium",
+        "unknown"
+      ],
+      "requiredDocs": [
+        "aadhaar"
+      ],
+      "optionalDocs": [
+        "fruits_id",
+        "rtc"
+      ]
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "Open to all cultivating farmers in Karnataka, including tenant farmers and sharecroppers.",
+        "Available at Hobli-level Custom Hiring Service Centres (CHSC)."
+      ],
+      "kn": [
+        "ಗುತ್ತಿಗೆ ರೈತರು ಮತ್ತು ಪಾಲುಗಾರರು ಸೇರಿದಂತೆ ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ಸಾಗುವಳಿ ರೈತರಿಗೆ ಲಭ್ಯವಿದೆ.",
+        "ಹೋಬಳಿ ಮಟ್ಟದ ಕೃಷಿ ಯಂತ್ರ ಧಾರೆ ಕೇಂದ್ರಗಳಲ್ಲಿ ಸೇವೆ ಲಭ್ಯ."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Non-agricultural commercial use."
+      ],
+      "kn": [
+        "ಕೃಷಿಯೇತರ ವಾಣಿಜ್ಯ ಬಳಕೆಗೆ ಅನ್ವಯಿಸುವುದಿಲ್ಲ."
+      ]
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "fruits_id",
+        "name": {
+          "en": "FRUITS ID (if available)",
+          "kn": "ಫ್ರೂಟ್ಸ್ (FRUITS) ಐಡಿ (ಲಭ್ಯವಿದ್ದರೆ)"
+        },
+        "type": "conditional"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "Visit your nearest Hobli-level Krishi Yantra Dhare centre or Raitha Samparka Kendra (RSK).",
+        "Provide your Aadhaar card and book the required machinery for your farming dates.",
+        "Pay only the government-approved subsidized rental rate."
+      ],
+      "kn": [
+        "ನಿಮ್ಮ ಹತ್ತಿರದ ಹೋಬಳಿ ಮಟ್ಟದ ಕೃಷಿ ಯಂತ್ರ ಧಾರೆ ಕೇಂದ್ರ ಅಥವಾ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರಕ್ಕೆ (RSK) ಭೇಟಿ ನೀಡಿ.",
+        "ನಿಮ್ಮ ಆಧಾರ್ ಕಾರ್ಡ್ ನೀಡಿ ಬೇಕಾದ ದಿನಾಂಕಕ್ಕೆ ಯಂತ್ರವನ್ನು ಬುಕ್ ಮಾಡಿ.",
+        "ಸರ್ಕಾರ ನಿಗದಿಪಡಿಸಿದ ಕಡಿಮೆ ಬಾಡಿಗೆ ದರವನ್ನು ಮಾತ್ರ ಪಾವತಿಸಿ."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "Hobli Krishi Yantra Dhare Centre",
+        "Raitha Samparka Kendra (RSK)"
+      ],
+      "kn": [
+        "ಹೋಬಳಿ ಕೃಷಿ ಯಂತ್ರ ಧಾರೆ ಕೇಂದ್ರ",
+        "ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ (RSK)"
+      ]
+    },
+    "officialPortal": "https://raitamitra.karnataka.gov.in/",
+    "officialSourceUrl": "https://raitamitra.karnataka.gov.in/",
+    "contactInfo": {
+      "en": "Contact local Raitha Samparka Kendra (RSK)",
+      "kn": "ಸ್ಥಳೀಯ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರವನ್ನು (RSK) ಸಂಪರ್ಕಿಸಿ"
+    },
+    "commonMistakes": {
+      "en": [
+        "Not booking machinery in advance during peak sowing/harvesting season."
+      ],
+      "kn": [
+        "ಬಿತ್ತನೆ ಅಥವಾ ಕೊಯ್ಲು ಸಮಯದಲ್ಲಿ ಮುಂಚಿತವಾಗಿ ಯಂತ್ರವನ್ನು ಬುಕ್ ಮಾಡದಿರುವುದು."
+      ]
+    },
+    "lastVerified": "2026-03-01",
+    "beneficiaryCategory": "farmer",
+    "level": "state",
+    "applicableStates": [
+      "karnataka"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "raitha-vidya-nidhi",
+    "category": "income_support",
+    "name": {
+      "en": "Karnataka Raitha Vidya Nidhi (Farmer Children Scholarship)",
+      "kn": "ಕರ್ನಾಟಕ ರೈತ ವಿದ್ಯಾನಿಧಿ (ರೈತರ ಮಕ್ಕಳ ವಿದ್ಯಾರ್ಥಿವೇತನ)"
+    },
+    "department": {
+      "en": "Department of Agriculture, Government of Karnataka",
+      "kn": "ಕೃಷಿ ಇಲಾಖೆ, ಕರ್ನಾಟಕ ಸರ್ಕಾರ"
+    },
+    "shortDescription": {
+      "en": "Annual scholarship support for children of Karnataka farmers pursuing higher education.",
+      "kn": "ಉನ್ನತ ಶಿಕ್ಷಣ ಪಡೆಯುತ್ತಿರುವ ಕರ್ನಾಟಕದ ರೈತರ ಮಕ್ಕಳಿಗೆ ವಾರ್ಷಿಕ ವಿದ್ಯಾರ್ಥಿವೇತನ ನೆರವು."
+    },
+    "benefits": {
+      "en": "Provides annual scholarship directly via DBT to children of registered farmers studying in PUC, ITI, Diploma, Degree, and Postgraduate courses. Verification required for current academic year.",
+      "kn": "ನೋಂದಾಯಿತ ರೈತರ ಮಕ್ಕಳಿಗೆ PUC, ITI, ಡಿಪ್ಲೊಮಾ, ಪದವಿ ಮತ್ತು ಸ್ನಾತಕೋತ್ತರ ಶಿಕ್ಷಣಕ್ಕಾಗಿ DBT ಮೂಲಕ ವಾರ್ಷಿಕ ವಿದ್ಯಾರ್ಥಿವೇತನ ನೀಡಲಾಗುತ್ತದೆ. ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಪರಿಶೀಲನೆ ಅಗತ್ಯ."
+    },
+    "eligibilityRules": {
+      "requiresLandOwnership": false,
+      "allowedLandOwnership": [
+        "owner",
+        "tenant",
+        "sharecropper",
+        "landless"
+      ],
+      "allowedLandSizes": [
+        "small_marginal",
+        "medium",
+        "large",
+        "unknown"
+      ],
+      "requiredDocs": [
+        "aadhaar",
+        "fruits_id",
+        "aadhaar_bank"
+      ],
+      "optionalDocs": [
+        "rtc"
+      ]
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "Parent must be a registered farmer / agricultural worker in Karnataka with a FRUITS ID.",
+        "Student must be enrolled in a recognized post-matriculation course in Karnataka."
+      ],
+      "kn": [
+        "ಪೋಷಕರು ಕರ್ನಾಟಕದಲ್ಲಿ FRUITS ಐಡಿ ಹೊಂದಿರುವ ನೋಂದಾಯಿತ ರೈತ/ಕೃಷಿ ಕಾರ್ಮಿಕರಾಗಿರಬೇಕು.",
+        "ವಿದ್ಯಾರ್ಥಿಯು ಕರ್ನಾಟಕದ ಮಾನ್ಯತೆ ಪಡೆದ ಕಾಲೇಜು/ಕೋರ್ಸ್‌ನಲ್ಲಿ ಓದುತ್ತಿರಬೇಕು."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Students not enrolled in recognized courses."
+      ],
+      "kn": [
+        "ಮಾನ್ಯತೆ ಪಡೆದ ಕೋರ್ಸ್‌ಗಳಲ್ಲಿ ಓದದ ವಿದ್ಯಾರ್ಥಿಗಳು."
+      ]
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card (Student & Parent)",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್ (ವಿದ್ಯಾರ್ಥಿ ಮತ್ತು ಪೋಷಕರ)"
+        },
+        "type": "required"
+      },
+      {
+        "id": "fruits_id",
+        "name": {
+          "en": "Parent's FRUITS ID",
+          "kn": "ಪೋಷಕರ ಫ್ರೂಟ್ಸ್ (FRUITS) ಐಡಿ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar_bank",
+        "name": {
+          "en": "Aadhaar-linked Bank Account",
+          "kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವ ಬ್ಯಾಂಕ್ ಖಾತೆ"
+        },
+        "type": "required"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "Ensure parent's FRUITS ID is active at the local Raitha Samparka Kendra (RSK).",
+        "Apply through the State Scholarship Portal (SSP - ssp.postmatric.karnataka.gov.in).",
+        "Link parent's FRUITS ID in the SSP application.",
+        "Scholarship is credited directly to the student's Aadhaar-linked bank account."
+      ],
+      "kn": [
+        "ಸ್ಥಳೀಯ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರದಲ್ಲಿ (RSK) ಪೋಷಕರ FRUITS ಐಡಿ ಸಕ್ರಿಯವಾಗಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+        "ರಾಜ್ಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ (SSP - ssp.postmatric.karnataka.gov.in) ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "SSP ಅರ್ಜಿಯಲ್ಲಿ ಪೋಷಕರ FRUITS ಐಡಿಯನ್ನು ಲಿಂಕ್ ಮಾಡಿ.",
+        "ವಿದ್ಯಾರ್ಥಿವೇತನವು ನೇರವಾಗಿ ವಿದ್ಯಾರ್ಥಿಯ ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮಾ ಆಗುತ್ತದೆ."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "Grama One Centre",
+        "Raitha Samparka Kendra (RSK)"
+      ],
+      "kn": [
+        "ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರ",
+        "ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ (RSK)"
+      ]
+    },
+    "officialPortal": "https://ssp.postmatric.karnataka.gov.in/",
+    "officialSourceUrl": "https://raitamitra.karnataka.gov.in/",
+    "contactInfo": {
+      "en": "SSP Helpline: 1902",
+      "kn": "SSP ಸಹಾಯವಾಣಿ: 1902"
+    },
+    "commonMistakes": {
+      "en": [
+        "Not linking parent's FRUITS ID in the SSP portal."
+      ],
+      "kn": [
+        "SSP ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪೋಷಕರ FRUITS ಐಡಿ ಲಿಂಕ್ ಮಾಡದಿರುವುದು."
+      ]
+    },
+    "lastVerified": "2026-03-01",
+    "beneficiaryCategory": "farmer",
+    "level": "state",
+    "applicableStates": [
+      "karnataka"
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "nmms",
+    "beneficiaryCategory": "student",
+    "level": "central",
+    "applicableStates": [
+      "all_india"
+    ],
+    "category": "scholarship",
+    "verificationStatus": "verified",
+    "name": {
+      "en": "National Means-cum-Merit Scholarship (NMMS)",
+      "kn": "ರಾಷ್ಟ್ರೀಯ ಮೀನ್ಸ್-ಕಮ್-ಮೆರಿಟ್ ವಿದ್ಯಾರ್ಥಿವೇತನ (NMMS)"
+    },
+    "department": {
+      "en": "Department of School Education & Literacy, Ministry of Education, Govt. of India",
+      "kn": "ಶಾಲಾ ಶಿಕ್ಷಣ ಮತ್ತು ಸಾಕ್ಷರತಾ ಇಲಾಖೆ, ಶಿಕ್ಷಣ ಸಚಿವಾಲಯ, ಭಾರತ ಸರ್ಕಾರ"
+    },
+    "shortDescription": {
+      "en": "Scholarship of ₹12,000 per annum for meritorious students from economically weaker sections studying in Class 9 to 12.",
+      "kn": "9 ರಿಂದ 12ನೇ ತರಗತಿಯಲ್ಲಿ ಓದುತ್ತಿರುವ ಆರ್ಥಿಕವಾಗಿ ಹಿಂದುಳಿದ ಪ್ರತಿಭಾವಂತ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ₹12,000 ವಿದ್ಯಾರ್ಥಿವೇತನ."
+    },
+    "benefits": {
+      "en": "Selected students receive ₹12,000 per year (₹1,000 per month) from Class 9 to Class 12 directly via DBT.",
+      "kn": "ಆಯ್ಕೆಯಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ 9ನೇ ತರಗತಿಯಿಂದ 12ನೇ ತರಗತಿಯವರೆಗೆ ಪ್ರತಿ ವರ್ಷ ₹12,000 (ತಿಂಗಳಿಗೆ ₹1,000) DBT ಮೂಲಕ ನೀಡಲಾಗುತ್ತದೆ."
+    },
+    "eligibilityRules": {
+      "allowedEducationLevels": [
+        "school",
+        "pre_university"
+      ],
+      "maxIncome": 350000,
+      "requiredDocs": [
+        "aadhaar",
+        "income_cert",
+        "aadhaar_bank",
+        "bonafide"
+      ]
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "Must be studying in Class 9 to 12 in a Government, Government-aided, or local body school.",
+        "Parental annual income must not exceed ₹3,50,000.",
+        "Must have passed the NMMS state-level selection test."
+      ],
+      "kn": [
+        "ಸರ್ಕಾರಿ, ಅನುದಾನಿತ ಅಥವಾ ಸ್ಥಳೀಯ ಸಂಸ್ಥೆಯ ಶಾಲೆಯಲ್ಲಿ 9 ರಿಂದ 12ನೇ ತರಗತಿಯಲ್ಲಿ ಓದುತ್ತಿರಬೇಕು.",
+        "ಪೋಷಕರ ವಾರ್ಷಿಕ ಆದಾಯ ₹3,50,000 ಮೀರಬಾರದು.",
+        "NMMS ರಾಜ್ಯ ಮಟ್ಟದ ಆಯ್ಕೆ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಉತ್ತೀರ್ಣರಾಗಿರಬೇಕು."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Students studying in private unaided schools, Kendriya Vidyalayas, or Jawahar Navodaya Vidyalayas."
+      ],
+      "kn": [
+        "ಖಾಸಗಿ ಅನುದಾನರಹಿತ ಶಾಲೆಗಳು, ಕೇಂದ್ರೀಯ ವಿದ್ಯಾಲಯ ಅಥವಾ ನವೋದಯ ವಿದ್ಯಾಲಯದ ವಿದ್ಯಾರ್ಥಿಗಳು."
+      ]
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "income_cert",
+        "name": {
+          "en": "Parent Income Certificate",
+          "kn": "ಪೋಷಕರ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar_bank",
+        "name": {
+          "en": "Aadhaar-linked Bank Account",
+          "kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವ ಬ್ಯಾಂಕ್ ಖಾತೆ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "bonafide",
+        "name": {
+          "en": "School Bonafide / Marksheet",
+          "kn": "ಶಾಲಾ ಬೋನಫೈಡ್ / ಅಂಕಪಟ್ಟಿ"
+        },
+        "type": "required"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "Appear for and qualify in the state-level NMMS examination conducted in Class 8.",
+        "Register on the National Scholarship Portal (scholarships.gov.in).",
+        "Fill the NMMS application form and upload income certificate and marksheet.",
+        "Submit for school/institute verification on NSP."
+      ],
+      "kn": [
+        "8ನೇ ತರಗತಿಯಲ್ಲಿ ನಡೆಯುವ ರಾಜ್ಯ ಮಟ್ಟದ NMMS ಪರೀಕ್ಷೆಯಲ್ಲಿ ಉತ್ತೀರ್ಣರಾಗಿ.",
+        "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ (scholarships.gov.in) ನಲ್ಲಿ ನೋಂದಾಯಿಸಿ.",
+        "NMMS ಅರ್ಜಿಯನ್ನು ಭರ್ತಿ ಮಾಡಿ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಅಂಕಪಟ್ಟಿ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.",
+        "ಶಾಲೆಯ ಮೂಲಕ ಆನ್‌ಲೈನ್ ಪರಿಶೀಲನೆ ಪೂರ್ಣಗೊಳಿಸಿ."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "Respective School / Block Education Office"
+      ],
+      "kn": [
+        "ಸಂಬಂಧಪಟ್ಟ ಶಾಲೆ / ಕ್ಷೇತ್ರ ಶಿಕ್ಷಣಾಧಿಕಾರಿ ಕಚೇರಿ"
+      ]
+    },
+    "officialPortal": "https://scholarships.gov.in/",
+    "officialSourceUrl": "https://dsel.education.gov.in/scheme/nmmss",
+    "contactInfo": {
+      "en": "NSP Helpdesk: 0120-6619540",
+      "kn": "NSP ಸಹಾಯವಾಣಿ: 0120-6619540"
+    },
+    "commonMistakes": {
+      "en": [
+        "Not renewing the scholarship on NSP every year in Class 10, 11, and 12."
+      ],
+      "kn": [
+        "10, 11 ಮತ್ತು 12ನೇ ತರಗತಿಯಲ್ಲಿ ಪ್ರತಿ ವರ್ಷ ನವೀಕರಣ (Renewal) ಮಾಡದಿರುವುದು."
+      ]
+    },
+    "lastVerified": "2026-03-01"
+  },
+  {
+    "id": "csss-college",
+    "beneficiaryCategory": "student",
+    "level": "central",
+    "applicableStates": [
+      "all_india"
+    ],
+    "category": "scholarship",
+    "verificationStatus": "verified",
+    "name": {
+      "en": "Central Sector Scheme of Scholarship for College & University Students",
+      "kn": "ಕಾಲೇಜು ಮತ್ತು ವಿಶ್ವವಿದ್ಯಾಲಯ ವಿದ್ಯಾರ್ಥಿಗಳ ಕೇಂದ್ರ ವಲಯ ವಿದ್ಯಾರ್ಥಿವೇತನ"
+    },
+    "department": {
+      "en": "Department of Higher Education, Ministry of Education, Govt. of India",
+      "kn": "ಉನ್ನತ ಶಿಕ್ಷಣ ಇಲಾಖೆ, ಶಿಕ್ಷಣ ಸಚಿವಾಲಯ, ಭಾರತ ಸರ್ಕಾರ"
+    },
+    "shortDescription": {
+      "en": "Merit-cum-means scholarship for meritorious Class 12 pass-outs pursuing regular college/university degrees.",
+      "kn": "12ನೇ ತರಗತಿಯಲ್ಲಿ ಉತ್ತಮ ಅಂಕ ಪಡೆದು ಪದವಿ/ಸ್ನಾತಕೋತ್ತರ ಕೋರ್ಸ್‌ಗಳಿಗೆ ಸೇರುವ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ."
+    },
+    "benefits": {
+      "en": "Provides ₹12,000 per annum at graduation level (first 3 years) and ₹20,000 per annum at post-graduation level via DBT.",
+      "kn": "ಪದವಿ ಹಂತದಲ್ಲಿ ವರ್ಷಕ್ಕೆ ₹12,000 (ಮೊದಲ 3 ವರ್ಷ) ಮತ್ತು ಸ್ನಾತಕೋತ್ತರ ಹಂತದಲ್ಲಿ ವರ್ಷಕ್ಕೆ ₹20,000 DBT ಮೂಲಕ ನೀಡಲಾಗುತ್ತದೆ."
+    },
+    "eligibilityRules": {
+      "allowedEducationLevels": [
+        "undergraduate",
+        "postgraduate"
+      ],
+      "maxIncome": 450000,
+      "requiredDocs": [
+        "aadhaar",
+        "income_cert",
+        "aadhaar_bank",
+        "bonafide"
+      ]
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "Must be above the 80th percentile of successful candidates in Class 12 board exams.",
+        "Pursuing regular degree courses (not correspondence/distance).",
+        "Gross parental/family income must not exceed ₹4,50,000 per annum."
+      ],
+      "kn": [
+        "12ನೇ ತರಗತಿ ಬೋರ್ಡ್ ಪರೀಕ್ಷೆಯಲ್ಲಿ 80ನೇ ಪರ್ಸೆಂಟೈಲ್‌ಗಿಂತ ಹೆಚ್ಚು ಅಂಕ ಪಡೆದಿರಬೇಕು.",
+        "ನಿಯಮಿತ ಪದವಿ ಕೋರ್ಸ್‌ನಲ್ಲಿ ಓದುತ್ತಿರಬೇಕು.",
+        "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ₹4,50,000 ಮೀರಬಾರದು."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Students pursuing diploma or distance/correspondence courses."
+      ],
+      "kn": [
+        "ಡಿಪ್ಲೊಮಾ ಅಥವಾ ದೂರಶಿಕ್ಷಣ ಕೋರ್ಸ್‌ಗಳಲ್ಲಿ ಓದುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು."
+      ]
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "income_cert",
+        "name": {
+          "en": "Family Income Certificate",
+          "kn": "ಕುಟುಂಬದ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar_bank",
+        "name": {
+          "en": "Aadhaar-linked Bank Account",
+          "kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವ ಬ್ಯಾಂಕ್ ಖಾತೆ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "bonafide",
+        "name": {
+          "en": "Class 12 Marksheet & College Bonafide",
+          "kn": "12ನೇ ತರಗತಿ ಅಂಕಪಟ್ಟಿ ಮತ್ತು ಕಾಲೇಜು ಬೋನಫೈಡ್"
+        },
+        "type": "required"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "Visit the National Scholarship Portal (scholarships.gov.in).",
+        "Complete One Time Registration (OTR) and apply under Department of Higher Education.",
+        "Upload required documents and submit for college verification."
+      ],
+      "kn": [
+        "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ (scholarships.gov.in) ಗೆ ಭೇಟಿ ನೀಡಿ.",
+        "OTR ನೋಂದಣಿ ಪೂರ್ಣಗೊಳಿಸಿ ಉನ್ನತ ಶಿಕ್ಷಣ ಇಲಾಖೆಯಡಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ದಾಖಲೆಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ ಕಾಲೇಜು ಪರಿಶೀಲನೆಗೆ ಸಲ್ಲಿಸಿ."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "Respective College Nodal Officer"
+      ],
+      "kn": [
+        "ಸಂಬಂಧಪಟ್ಟ ಕಾಲೇಜಿನ ನೋಡಲ್ ಅಧಿಕಾರಿ"
+      ]
+    },
+    "officialPortal": "https://scholarships.gov.in/",
+    "officialSourceUrl": "https://www.education.gov.in/scholarships",
+    "contactInfo": {
+      "en": "NSP Helpdesk: 0120-6619540",
+      "kn": "NSP ಸಹಾಯವಾಣಿ: 0120-6619540"
+    },
+    "commonMistakes": {
+      "en": [
+        "Applying without OTR or missing college-level verification deadline."
+      ],
+      "kn": [
+        "OTR ಇಲ್ಲದೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು ಅಥವಾ ಕಾಲೇಜು ಪರಿಶೀಲನೆ ಕೊನೆಯ ದಿನಾಂಕ ತಪ್ಪಿಸುವುದು."
+      ]
+    },
+    "lastVerified": "2026-03-01"
+  },
+  {
+    "id": "post-matric-sc",
+    "beneficiaryCategory": "student",
+    "level": "central",
+    "applicableStates": [
+      "all_india"
+    ],
+    "category": "scholarship",
+    "verificationStatus": "verified",
+    "name": {
+      "en": "Post Matric Scholarship for SC Students",
+      "kn": "ಪರಿಶಿಷ್ಟ ಜಾತಿ (SC) ವಿದ್ಯಾರ್ಥಿಗಳ ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ"
+    },
+    "department": {
+      "en": "Ministry of Social Justice & Empowerment, Govt. of India",
+      "kn": "ಸಾಮಾಜಿಕ ನ್ಯಾಯ ಮತ್ತು ಸಬಲೀಕರಣ ಸಚಿವಾಲಯ, ಭಾರತ ಸರ್ಕಾರ"
+    },
+    "shortDescription": {
+      "en": "Tuition fee reimbursement and academic allowance for Scheduled Caste students studying after Class 10.",
+      "kn": "10ನೇ ತರಗತಿಯ ನಂತರ ಓದುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಜಾತಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ಮರುಪಾವತಿ ಮತ್ತು ವಿದ್ಯಾರ್ಥಿವೇತನ."
+    },
+    "benefits": {
+      "en": "Covers compulsory non-refundable tuition fees and provides an annual academic allowance directly to the student’s bank account.",
+      "kn": "ಕಡ್ಡಾಯ ಬೋಧನಾ ಶುಲ್ಕ ಮರುಪಾವತಿ ಮತ್ತು ವಾರ್ಷಿಕ ಶೈಕ್ಷಣಿಕ ಭತ್ಯೆಯನ್ನು ನೇರವಾಗಿ ವಿದ್ಯಾರ್ಥಿಯ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ನೀಡಲಾಗುತ್ತದೆ."
+    },
+    "eligibilityRules": {
+      "allowedEducationLevels": [
+        "pre_university",
+        "diploma",
+        "undergraduate",
+        "postgraduate",
+        "phd",
+        "vocational"
+      ],
+      "allowedCategories": [
+        "sc"
+      ],
+      "maxIncome": 250000,
+      "requiredDocs": [
+        "aadhaar",
+        "caste_cert",
+        "income_cert",
+        "aadhaar_bank",
+        "bonafide"
+      ]
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "Must belong to Scheduled Caste (SC) category.",
+        "Must be studying in a recognized post-matriculation / post-secondary course.",
+        "Parent/guardian annual income must not exceed ₹2,50,000."
+      ],
+      "kn": [
+        "ಪರಿಶಿಷ್ಟ ಜಾತಿ (SC) ವರ್ಗಕ್ಕೆ ಸೇರಿರಬೇಕು.",
+        "ಮಾನ್ಯತೆ ಪಡೆದ ಮೆಟ್ರಿಕ್ ನಂತರದ ಕೋರ್ಸ್‌ನಲ್ಲಿ ಓದುತ್ತಿರಬೇಕು.",
+        "ಪೋಷಕರ ವಾರ್ಷಿಕ ಆದಾಯ ₹2,50,000 ಮೀರಬಾರದು."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Students with family income above ₹2,50,000."
+      ],
+      "kn": [
+        "₹2,50,000 ಗಿಂತ ಹೆಚ್ಚು ಕುಟುಂಬ ಆದಾಯ ಹೊಂದಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು."
+      ]
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "caste_cert",
+        "name": {
+          "en": "SC Caste Certificate",
+          "kn": "SC ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "income_cert",
+        "name": {
+          "en": "Income Certificate",
+          "kn": "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar_bank",
+        "name": {
+          "en": "Aadhaar-linked Bank Account",
+          "kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವ ಬ್ಯಾಂಕ್ ಖಾತೆ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "bonafide",
+        "name": {
+          "en": "Fee Receipt & Bonafide Certificate",
+          "kn": "ಶುಲ್ಕ ರಸೀದಿ ಮತ್ತು ಬೋನಫೈಡ್ ಪ್ರಮಾಣಪತ್ರ"
+        },
+        "type": "required"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "Apply via your State Scholarship Portal (e.g., SSP Karnataka at ssp.postmatric.karnataka.gov.in) or NSP (scholarships.gov.in).",
+        "Upload Caste, Income, and Bonafide/Fee details.",
+        "Submit for institute and district social welfare verification."
+      ],
+      "kn": [
+        "ನಿಮ್ಮ ರಾಜ್ಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ (ಉದಾ: SSP ಕರ್ನಾಟಕ) ಅಥವಾ NSP ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ಜಾತಿ, ಆದಾಯ ಮತ್ತು ಶುಲ್ಕ ರಸೀದಿ ವಿವರಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.",
+        "ಕಾಲೇಜು ಮತ್ತು ಸಮಾಜ ಕಲ್ಯಾಣ ಇಲಾಖೆಯ ಪರಿಶೀಲನೆಗೆ ಸಲ್ಲಿಸಿ."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "District Social Welfare Office",
+        "Grama One Centre"
+      ],
+      "kn": [
+        "ಜಿಲ್ಲಾ ಸಮಾಜ ಕಲ್ಯಾಣ ಕಚೇರಿ",
+        "ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರ"
+      ]
+    },
+    "officialPortal": "https://scholarships.gov.in/",
+    "officialSourceUrl": "https://socialjustice.gov.in/",
+    "contactInfo": {
+      "en": "NSP Helpdesk: 0120-6619540 / SSP Karnataka: 1902",
+      "kn": "NSP ಸಹಾಯವಾಣಿ: 0120-6619540 / SSP ಕರ್ನಾಟಕ: 1902"
+    },
+    "commonMistakes": {
+      "en": [
+        "Bank account not seeded with Aadhaar (NPCI)."
+      ],
+      "kn": [
+        "ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಆಧಾರ್ (NPCI) ಲಿಂಕ್ ಆಗದಿರುವುದು."
+      ]
+    },
+    "lastVerified": "2026-03-01"
+  },
+  {
+    "id": "post-matric-st",
+    "beneficiaryCategory": "student",
+    "level": "central",
+    "applicableStates": [
+      "all_india"
+    ],
+    "category": "scholarship",
+    "verificationStatus": "verified",
+    "name": {
+      "en": "Post Matric Scholarship for ST Students",
+      "kn": "ಪರಿಶಿಷ್ಟ ಪಂಗಡ (ST) ವಿದ್ಯಾರ್ಥಿಗಳ ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ"
+    },
+    "department": {
+      "en": "Ministry of Tribal Affairs, Govt. of India",
+      "kn": "ಬುಡಕಟ್ಟು ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ, ಭಾರತ ಸರ್ಕಾರ"
+    },
+    "shortDescription": {
+      "en": "Financial assistance and fee reimbursement for Scheduled Tribe students pursuing post-matric education.",
+      "kn": "ಮೆಟ್ರಿಕ್ ನಂತರದ ಶಿಕ್ಷಣ ಪಡೆಯುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಪಂಗಡದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಆರ್ಥಿಕ ನೆರವು ಮತ್ತು ಶುಲ್ಕ ಮರುಪಾವತಿ."
+    },
+    "benefits": {
+      "en": "Covers tuition fees and maintenance allowance transferred via DBT.",
+      "kn": "ಬೋಧನಾ ಶುಲ್ಕ ಮತ್ತು ನಿರ್ವಹಣಾ ಭತ್ಯೆಯನ್ನು DBT ಮೂಲಕ ನೀಡಲಾಗುತ್ತದೆ."
+    },
+    "eligibilityRules": {
+      "allowedEducationLevels": [
+        "pre_university",
+        "diploma",
+        "undergraduate",
+        "postgraduate",
+        "phd",
+        "vocational"
+      ],
+      "allowedCategories": [
+        "st"
+      ],
+      "maxIncome": 250000,
+      "requiredDocs": [
+        "aadhaar",
+        "caste_cert",
+        "income_cert",
+        "aadhaar_bank",
+        "bonafide"
+      ]
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "Must belong to Scheduled Tribe (ST) category.",
+        "Studying in a recognized post-matriculation course.",
+        "Family annual income must not exceed ₹2,50,000."
+      ],
+      "kn": [
+        "ಪರಿಶಿಷ್ಟ ಪಂಗಡ (ST) ವರ್ಗಕ್ಕೆ ಸೇರಿರಬೇಕು.",
+        "ಮಾನ್ಯತೆ ಪಡೆದ ಮೆಟ್ರಿಕ್ ನಂತರದ ಕೋರ್ಸ್‌ನಲ್ಲಿ ಓದುತ್ತಿರಬೇಕು.",
+        "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ₹2,50,000 ಮೀರಬಾರದು."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Students with family income above ₹2,50,000."
+      ],
+      "kn": [
+        "₹2,50,000 ಗಿಂತ ಹೆಚ್ಚು ಆದಾಯವಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು."
+      ]
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "caste_cert",
+        "name": {
+          "en": "ST Caste Certificate",
+          "kn": "ST ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "income_cert",
+        "name": {
+          "en": "Income Certificate",
+          "kn": "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar_bank",
+        "name": {
+          "en": "Aadhaar-linked Bank Account",
+          "kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವ ಬ್ಯಾಂಕ್ ಖಾತೆ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "bonafide",
+        "name": {
+          "en": "Fee Receipt & Bonafide Certificate",
+          "kn": "ಶುಲ್ಕ ರಸೀದಿ ಮತ್ತು ಬೋನಫೈಡ್ ಪ್ರಮಾಣಪತ್ರ"
+        },
+        "type": "required"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "Apply through NSP (scholarships.gov.in) or your State Scholarship Portal.",
+        "Submit Aadhaar, ST Caste Certificate, Income Certificate, and Fee Receipt."
+      ],
+      "kn": [
+        "NSP (scholarships.gov.in) ಅಥವಾ ರಾಜ್ಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ಆಧಾರ್, ST ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ, ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಶುಲ್ಕ ರಸೀದಿ ಸಲ್ಲಿಸಿ."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "District Tribal Welfare Office",
+        "Grama One Centre"
+      ],
+      "kn": [
+        "ಜಿಲ್ಲಾ ಬುಡಕಟ್ಟು ಕಲ್ಯಾಣ ಕಚೇರಿ",
+        "ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರ"
+      ]
+    },
+    "officialPortal": "https://scholarships.gov.in/",
+    "officialSourceUrl": "https://tribal.nic.in/",
+    "contactInfo": {
+      "en": "NSP Helpdesk: 0120-6619540",
+      "kn": "NSP ಸಹಾಯವಾಣಿ: 0120-6619540"
+    },
+    "commonMistakes": {
+      "en": [
+        "Submitting expired income certificate."
+      ],
+      "kn": [
+        "ಅವಧಿ ಮುಗಿದ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಸಲ್ಲಿಸುವುದು."
+      ]
+    },
+    "lastVerified": "2026-03-01"
+  },
+  {
+    "id": "karnataka-vidyasiri",
+    "beneficiaryCategory": "student",
+    "level": "state",
+    "applicableStates": [
+      "karnataka"
+    ],
+    "category": "scholarship",
+    "verificationStatus": "verified",
+    "name": {
+      "en": "Karnataka Vidyasiri (Food & Accommodation Scholarship)",
+      "kn": "ಕರ್ನಾಟಕ ವಿದ್ಯಾಸಿರಿ (ಊಟ ಮತ್ತು ವಸತಿ ಸಹಾಯ ಯೋಜನೆ)"
+    },
+    "department": {
+      "en": "Backward Classes Welfare Department, Govt. of Karnataka",
+      "kn": "ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಕಲ್ಯಾಣ ಇಲಾಖೆ, ಕರ್ನಾಟಕ ಸರ್ಕಾರ"
+    },
+    "shortDescription": {
+      "en": "Monthly food and accommodation stipend for OBC/minority students in Karnataka who did not get hostel admission.",
+      "kn": "ವಸತಿ ನಿಲಯದಲ್ಲಿ ಪ್ರವೇಶ ಸಿಗದ ಕರ್ನಾಟಕದ ಹಿಂದುಳಿದ ವರ್ಗಗಳ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮಾಸಿಕ ಊಟ ಮತ್ತು ವಸತಿ ಭತ್ಯೆ."
+    },
+    "benefits": {
+      "en": "Provides ₹1,500 per month (for 10 months in an academic year) directly to the student’s bank account.",
+      "kn": "ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ತಿಂಗಳಿಗೆ ₹1,500 ರಂತೆ (ಶೈಕ್ಷಣಿಕ ವರ್ಷದಲ್ಲಿ 10 ತಿಂಗಳು) ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ನೀಡಲಾಗುತ್ತದೆ."
+    },
+    "eligibilityRules": {
+      "allowedEducationLevels": [
+        "pre_university",
+        "diploma",
+        "undergraduate",
+        "postgraduate"
+      ],
+      "allowedCategories": [
+        "obc",
+        "minority"
+      ],
+      "maxIncome": 250000,
+      "requiredDocs": [
+        "aadhaar",
+        "caste_cert",
+        "income_cert",
+        "aadhaar_bank",
+        "bonafide"
+      ]
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "Must be a domicile of Karnataka belonging to OBC/Minority categories.",
+        "Must be studying in a post-matric course and residing at least 5 km away from the college without government hostel admission."
+      ],
+      "kn": [
+        "ಕರ್ನಾಟಕದ ನಿವಾಸಿಯಾಗಿದ್ದು OBC/ಅಲ್ಪಸಂಖ್ಯಾತ ವರ್ಗಕ್ಕೆ ಸೇರಿರಬೇಕು.",
+        "ಮೆಟ್ರಿಕ್ ನಂತರದ ಕೋರ್ಸ್‌ನಲ್ಲಿ ಓದುತ್ತಿದ್ದು, ಸರ್ಕಾರಿ ವಸತಿ ನಿಲಯ ಸಿಗದ ವಿದ್ಯಾರ್ಥಿಯಾಗಿರಬೇಕು."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Students already residing in government hostels."
+      ],
+      "kn": [
+        "ಈಗಾಗಲೇ ಸರ್ಕಾರಿ ವಸತಿ ನಿಲಯದಲ್ಲಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು."
+      ]
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "caste_cert",
+        "name": {
+          "en": "OBC Caste Certificate",
+          "kn": "OBC ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "income_cert",
+        "name": {
+          "en": "Income Certificate",
+          "kn": "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar_bank",
+        "name": {
+          "en": "Aadhaar-linked Bank Account",
+          "kn": "ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವ ಬ್ಯಾಂಕ್ ಖಾತೆ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "bonafide",
+        "name": {
+          "en": "College Bonafide Certificate",
+          "kn": "ಕಾಲೇಜು ಬೋನಫೈಡ್ ಪ್ರಮಾಣಪತ್ರ"
+        },
+        "type": "required"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "Apply online through Karnataka State Scholarship Portal (ssp.postmatric.karnataka.gov.in).",
+        "Select Vidyasiri option and upload required caste, income, and bonafide details."
+      ],
+      "kn": [
+        "ಕರ್ನಾಟಕ ರಾಜ್ಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ (ssp.postmatric.karnataka.gov.in) ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ವಿದ್ಯಾಸಿರಿ ಆಯ್ಕೆಯನ್ನು ಆರಿಸಿ ಜಾತಿ, ಆದಾಯ ಮತ್ತು ಬೋನಫೈಡ್ ವಿವರಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "Taluk Backward Classes Welfare Office",
+        "Grama One Centre"
+      ],
+      "kn": [
+        "ತಾಲ್ಲೂಕು ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಕಲ್ಯಾಣ ಕಚೇರಿ",
+        "ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರ"
+      ]
+    },
+    "officialPortal": "https://ssp.postmatric.karnataka.gov.in/",
+    "officialSourceUrl": "https://bcwd.karnataka.gov.in/",
+    "contactInfo": {
+      "en": "SSP Helpline: 1902",
+      "kn": "SSP ಸಹಾಯವಾಣಿ: 1902"
+    },
+    "commonMistakes": {
+      "en": [
+        "Not attaching RD number of Caste/Income certificate."
+      ],
+      "kn": [
+        "ಜಾತಿ/ಆದಾಯ ಪ್ರಮಾಣಪತ್ರದ RD ಸಂಖ್ಯೆ ನಮೂದಿಸದಿರುವುದು."
+      ]
+    },
+    "lastVerified": "2026-03-01"
+  },
+  {
+    "id": "pmay-housing",
+    "beneficiaryCategory": "citizen",
+    "level": "central",
+    "applicableStates": [
+      "all_india"
+    ],
+    "category": "housing",
+    "verificationStatus": "verified",
+    "name": {
+      "en": "Pradhan Mantri Awas Yojana (PMAY – Housing for All)",
+      "kn": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಆವಾಸ್ ಯೋಜನೆ (PMAY – ಎಲ್ಲರಿಗೂ ಮನೆ)"
+    },
+    "department": {
+      "en": "Ministry of Housing & Urban Affairs / Ministry of Rural Development",
+      "kn": "ವಸತಿ ಮತ್ತು ನಗರ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ / ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ ಸಚಿವಾಲಯ"
+    },
+    "shortDescription": {
+      "en": "Financial assistance for constructing or buying a pucca house for economically weaker and low-income families.",
+      "kn": "ಆರ್ಥಿಕವಾಗಿ ಹಿಂದುಳಿದ ಮತ್ತು ಕಡಿಮೆ ಆದಾಯದ ಕುಟುಂಬಗಳಿಗೆ ಪಕ್ಕಾ ಮನೆ ನಿರ್ಮಾಣ ಅಥವಾ ಖರೀದಿಗೆ ಆರ್ಥಿಕ ನೆರವು."
+    },
+    "benefits": {
+      "en": "Provides financial subsidy/assistance for house construction (PMAY-G in rural areas, PMAY-U in urban areas). Verification required for current phase.",
+      "kn": "ಮನೆ ನಿರ್ಮಾಣಕ್ಕೆ ಸರ್ಕಾರದಿಂದ ಆರ್ಥಿಕ ಸಹಾಯಧನ ನೀಡಲಾಗುತ್ತದೆ (ಗ್ರಾಮೀಣ ಭಾಗದಲ್ಲಿ PMAY-G, ನಗರ ಭಾಗದಲ್ಲಿ PMAY-U)."
+    },
+    "eligibilityRules": {
+      "requiresNoPuccaHouse": true,
+      "maxIncome": 600000,
+      "requiredDocs": [
+        "aadhaar",
+        "income_cert",
+        "aadhaar_bank"
+      ]
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "Family must not own a pucca house anywhere in India.",
+        "Must belong to EWS, LIG, or eligible rural houseless category."
+      ],
+      "kn": [
+        "ಭಾರತದ ಎಲ್ಲಿಯೂ ಕುಟುಂಬದ ಹೆಸರಿನಲ್ಲಿ ಪಕ್ಕಾ ಮನೆ ಇರಬಾರದು.",
+        "ಆರ್ಥಿಕವಾಗಿ ಹಿಂದುಳಿದ (EWS/LIG) ಅಥವಾ ಅರ್ಹ ಗ್ರಾಮೀಣ ವಸತಿರಹಿತ ವರ್ಗಕ್ಕೆ ಸೇರಿರಬೇಕು."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Families already owning a pucca house or having availed central housing subsidy earlier."
+      ],
+      "kn": [
+        "ಈಗಾಗಲೇ ಪಕ್ಕಾ ಮನೆ ಹೊಂದಿರುವ ಅಥವಾ ಹಿಂದೆ ವಸತಿ ಸಬ್ಸಿಡಿ ಪಡೆದ ಕುಟುಂಬಗಳು."
+      ]
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "income_cert",
+        "name": {
+          "en": "Income Certificate",
+          "kn": "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar_bank",
+        "name": {
+          "en": "Bank Account Details",
+          "kn": "ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರಗಳು"
+        },
+        "type": "required"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "For Urban: Apply via pmaymis.gov.in or your local Municipal Corporation / ULB.",
+        "For Rural: Contact your Gram Panchayat for SECC/Awaas+ beneficiary list verification."
+      ],
+      "kn": [
+        "ನಗರ ಪ್ರದೇಶ: pmaymis.gov.in ಅಥವಾ ಸ್ಥಳೀಯ ನಗರಸಭೆ/ಪಾಲಿಕೆ ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ಗ್ರಾಮೀಣ ಪ್ರದೇಶ: ಗ್ರಾಮ ಪಂಚಾಯಿತಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ ಪಟ್ಟಿಯಲ್ಲಿ ಹೆಸರು ಪರಿಶೀಲಿಸಿ."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "Gram Panchayat (Rural)",
+        "Municipal / ULB Office (Urban)",
+        "CSC"
+      ],
+      "kn": [
+        "ಗ್ರಾಮ ಪಂಚಾಯಿತಿ (ಗ್ರಾಮೀಣ)",
+        "ನಗರಸಭೆ / ಪಾಲಿಕೆ ಕಚೇರಿ (ನಗರ)",
+        "CSC ಕೇಂದ್ರ"
+      ]
+    },
+    "officialPortal": "https://pmaymis.gov.in/",
+    "officialSourceUrl": "https://pmaymis.gov.in/",
+    "contactInfo": {
+      "en": "PMAY-U Helpline: 1800-11-6163",
+      "kn": "PMAY-U ಸಹಾಯವಾಣಿ: 1800-11-6163"
+    },
+    "commonMistakes": {
+      "en": [
+        "Paying middlemen for housing allotment."
+      ],
+      "kn": [
+        "ಮನೆ ಮಂಜೂರಾತಿಗಾಗಿ ಮಧ್ಯವರ್ತಿಗಳಿಗೆ ಹಣ ನೀಡುವುದು."
+      ]
+    },
+    "lastVerified": "2026-03-01"
+  },
+  {
+    "id": "ayushman-bharat",
+    "beneficiaryCategory": "citizen",
+    "level": "central",
+    "applicableStates": [
+      "all_india"
+    ],
+    "category": "healthcare",
+    "verificationStatus": "verified",
+    "name": {
+      "en": "Ayushman Bharat – PM-JAY (Health Insurance)",
+      "kn": "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ – PM-JAY (ಆರೋಗ್ಯ ವಿಮೆ)"
+    },
+    "department": {
+      "en": "National Health Authority, Ministry of Health & Family Welfare",
+      "kn": "ರಾಷ್ಟ್ರೀಯ ಆರೋಗ್ಯ ಪ್ರಾಧಿಕಾರ, ಆರೋಗ್ಯ ಮತ್ತು ಕುಟುಂಬ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯ"
+    },
+    "shortDescription": {
+      "en": "Free health insurance coverage up to ₹5 lakh per family per year for secondary and tertiary hospitalization.",
+      "kn": "ಪ್ರತಿ ಕುಟುಂಬಕ್ಕೆ ವರ್ಷಕ್ಕೆ ₹5 ಲಕ್ಷದವರೆಗೆ ಉಚಿತ ಆಸ್ಪತ್ರೆ ಚಿಕಿತ್ಸೆ ನೀಡುವ ಆರೋಗ್ಯ ವಿಮಾ ಯೋಜನೆ."
+    },
+    "benefits": {
+      "en": "Provides cashless treatment up to ₹5,00,000 per family per year at empanelled public and private hospitals across India.",
+      "kn": "ಭಾರತದಾದ್ಯಂತ ನೋಂದಾಯಿತ ಸರ್ಕಾರಿ ಮತ್ತು ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಗಳಲ್ಲಿ ಪ್ರತಿ ವರ್ಷ ₹5,00,000 ವರೆಗೆ ನಗದು ರಹಿತ ಚಿಕಿತ್ಸೆ ಲಭ್ಯ."
+    },
+    "eligibilityRules": {
+      "maxIncome": 250000,
+      "requiredDocs": [
+        "aadhaar",
+        "ration_card"
+      ]
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "Eligible as per SECC 2011 database, BPL / Antyodaya ration card holders, or state-extended categories (e.g., Arogya Karnataka)."
+      ],
+      "kn": [
+        "SECC 2011 ಪಟ್ಟಿ, ಬಿಪಿಎಲ್ / ಅಂತ್ಯೋದಯ ರೇಷನ್ ಕಾರ್ಡ್ ಹೊಂದಿರುವವರು ಅಥವಾ ರಾಜ್ಯ ಆರೋಗ್ಯ ಯೋಜನೆಯಡಿ ಅರ್ಹರಾದವರು."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Well-off families not covered under BPL/SECC or state-extended criteria."
+      ],
+      "kn": [
+        "ಬಿಪಿಎಲ್/SECC ವ್ಯಾಪ್ತಿಗೆ ಬರದ ಕುಟುಂಬಗಳು."
+      ]
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "ration_card",
+        "name": {
+          "en": "Ration Card (BPL / Antyodaya)",
+          "kn": "ರೇಷನ್ ಕಾರ್ಡ್ (BPL / ಅಂತ್ಯೋದಯ)"
+        },
+        "type": "required"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "Check your eligibility on beneficiary.nha.gov.in using your mobile number or ration card.",
+        "Complete eKYC at a Grama One, CSC, or empanelled hospital Ayushman Mitra desk to download your Ayushman Card."
+      ],
+      "kn": [
+        "beneficiary.nha.gov.in ನಲ್ಲಿ ನಿಮ್ಮ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಅಥವಾ ರೇಷನ್ ಕಾರ್ಡ್ ಮೂಲಕ ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ.",
+        "ಗ್ರಾಮ ಒನ್, CSC ಅಥವಾ ಆಸ್ಪತ್ರೆಯ ಆಯುಷ್ಮಾನ್ ಮಿತ್ರ ಕೇಂದ್ರದಲ್ಲಿ eKYC ಪೂರ್ಣಗೊಳಿಸಿ ಕಾರ್ಡ್ ಪಡೆಯಿರಿ."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "Empanelled Hospitals (Ayushman Mitra)",
+        "Grama One",
+        "CSC"
+      ],
+      "kn": [
+        "ನೋಂದಾಯಿತ ಆಸ್ಪತ್ರೆಗಳು",
+        "ಗ್ರಾಮ ಒನ್",
+        "CSC ಕೇಂದ್ರ"
+      ]
+    },
+    "officialPortal": "https://beneficiary.nha.gov.in/",
+    "officialSourceUrl": "https://pmjay.gov.in/",
+    "contactInfo": {
+      "en": "PM-JAY Toll-Free: 14555",
+      "kn": "PM-JAY ಸಹಾಯವಾಣಿ: 14555"
+    },
+    "commonMistakes": {
+      "en": [
+        "Not completing eKYC for all family members."
+      ],
+      "kn": [
+        "ಕುಟುಂಬದ ಎಲ್ಲಾ ಸದಸ್ಯರಿಗೆ eKYC ಪೂರ್ಣಗೊಳಿಸದಿರುವುದು."
+      ]
+    },
+    "lastVerified": "2026-03-01"
+  },
+  {
+    "id": "atal-pension",
+    "beneficiaryCategory": "citizen",
+    "level": "central",
+    "applicableStates": [
+      "all_india"
+    ],
+    "category": "pension",
+    "verificationStatus": "verified",
+    "name": {
+      "en": "Atal Pension Yojana (APY)",
+      "kn": "ಅಟಲ್ ಪಿಂಚಣಿ ಯೋಜನೆ (APY)"
+    },
+    "department": {
+      "en": "PFRDA / Ministry of Finance, Govt. of India",
+      "kn": "PFRDA / ಹಣಕಾಸು ಸಚಿವಾಲಯ, ಭಾರತ ಸರ್ಕಾರ"
+    },
+    "shortDescription": {
+      "en": "Guaranteed monthly pension of ₹1,000 to ₹5,000 after age 60 for unorganized sector workers.",
+      "kn": "ಅಸಂಘಟಿತ ವಲಯದ ಕಾರ್ಮಿಕರಿಗೆ 60 ವರ್ಷದ ನಂತರ ತಿಂಗಳಿಗೆ ₹1,000 ದಿಂದ ₹5,000 ವರೆಗೆ ಖಚಿತ ಪಿಂಚಣಿ ಯೋಜನೆ."
+    },
+    "benefits": {
+      "en": "Provides a guaranteed monthly pension of ₹1,000, ₹2,000, ₹3,000, ₹4,000, or ₹5,000 after turning 60, depending on monthly contribution.",
+      "kn": "60 ವರ್ಷ ತುಂಬಿದ ನಂತರ ತಿಂಗಳಿಗೆ ₹1,000 ದಿಂದ ₹5,000 ವರೆಗೆ ಖಚಿತ ಪಿಂಚಣಿ ಸಿಗುತ್ತದೆ."
+    },
+    "eligibilityRules": {
+      "minAge": 18,
+      "maxAge": 40,
+      "requiredDocs": [
+        "aadhaar",
+        "aadhaar_bank"
+      ]
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "Must be an Indian citizen aged between 18 and 40 years.",
+        "Must have an active savings bank account.",
+        "Must not be an income tax payer (effective Oct 2022)."
+      ],
+      "kn": [
+        "18 ರಿಂದ 40 ವರ್ಷದೊಳಗಿನ ಭಾರತೀಯ ನಾಗರಿಕರಾಗಿರಬೇಕು.",
+        "ಸಕ್ರಿಯ ಉಳಿತಾಯ ಬ್ಯಾಂಕ್ ಖಾತೆ ಹೊಂದಿರಬೇಕು.",
+        "ಆದಾಯ ತೆರಿಗೆ ಪಾವತಿದಾರರಾಗಿರಬಾರದು."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Individuals aged above 40 years and income tax payers."
+      ],
+      "kn": [
+        "40 ವರ್ಷ ಮೇಲ್ಪಟ್ಟವರು ಮತ್ತು ಆದಾಯ ತೆರಿಗೆ ಪಾವತಿದಾರರು."
+      ]
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar_bank",
+        "name": {
+          "en": "Savings Bank Account",
+          "kn": "ಉಳಿತಾಯ ಬ್ಯಾಂಕ್ ಖಾತೆ"
+        },
+        "type": "required"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "Visit your bank branch or post office where you have a savings account.",
+        "Fill out the Atal Pension Yojana registration form and choose your pension slab (₹1,000–₹5,000)."
+      ],
+      "kn": [
+        "ನಿಮ್ಮ ಉಳಿತಾಯ ಖಾತೆ ಇರುವ ಬ್ಯಾಂಕ್ ಶಾಖೆ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿಗೆ ಭೇಟಿ ನೀಡಿ.",
+        "APY ನೋಂದಣಿ ಫಾರ್ಮ್ ಭರ್ತಿ ಮಾಡಿ ನಿಮ್ಮ ಪಿಂಚಣಿ ಮೊತ್ತವನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "Any Nationalized / Rural Bank Branch",
+        "Post Office"
+      ],
+      "kn": [
+        "ಬ್ಯಾಂಕ್ ಶಾಖೆಗಳು",
+        "ಅಂಚೆ ಕಚೇರಿ"
+      ]
+    },
+    "officialPortal": "https://www.npscra.nsdl.co.in/scheme-details.php",
+    "officialSourceUrl": "https://www.pfrda.org.in/",
+    "contactInfo": {
+      "en": "APY Toll-Free: 1800-110-069",
+      "kn": "APY ಸಹಾಯವಾಣಿ: 1800-110-069"
+    },
+    "commonMistakes": {
+      "en": [
+        "Not maintaining sufficient balance for monthly auto-debit."
+      ],
+      "kn": [
+        "ಮಾಸಿಕ ಕಂತು ಕಡಿತಗೊಳ್ಳಲು ಖಾತೆಯಲ್ಲಿ ಸಾಕಷ್ಟು ಹಣ ಇಡದಿರುವುದು."
+      ]
+    },
+    "lastVerified": "2026-03-01"
+  },
+  {
+    "id": "pm-ujjwala",
+    "beneficiaryCategory": "citizen",
+    "level": "central",
+    "applicableStates": [
+      "all_india"
+    ],
+    "category": "welfare",
+    "verificationStatus": "verified",
+    "name": {
+      "en": "Pradhan Mantri Ujjwala Yojana (PMUY – Free LPG Connection)",
+      "kn": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಉಜ್ವಲ ಯೋಜನೆ (PMUY – ಉಚಿತ ಗ್ಯಾಸ್ ಸಂಪರ್ಕ)"
+    },
+    "department": {
+      "en": "Ministry of Petroleum & Natural Gas, Govt. of India",
+      "kn": "ಪೆಟ್ರೋಲಿಯಂ ಮತ್ತು ನೈಸರ್ಗಿಕ ಅನಿಲ ಸಚಿವಾಲಯ, ಭಾರತ ಸರ್ಕಾರ"
+    },
+    "shortDescription": {
+      "en": "Deposit-free LPG cooking gas connection for adult women from poor households.",
+      "kn": "ಬಡ ಕುಟುಂಬಗಳ ವಯಸ್ಕ ಮಹಿಳೆಯರಿಗೆ ಠೇವಣಿ ರಹಿತ ಉಚಿತ ಎಲ್‌ಪಿಜಿ ಅಡುಗೆ ಅನಿಲ ಸಂಪರ್ಕ."
+    },
+    "benefits": {
+      "en": "Provides a deposit-free LPG connection with financial support for the first refill and stove as per scheme norms.",
+      "kn": "ಠೇವಣಿ ರಹಿತ ಎಲ್‌ಪಿಜಿ ಸಂಪರ್ಕ ಮತ್ತು ಮೊದಲ ಸಿಲಿಂಡರ್/ಸ್ಟೌವ್‌ಗೆ ಆರ್ಥಿಕ ನೆರವು ನೀಡಲಾಗುತ್ತದೆ."
+    },
+    "eligibilityRules": {
+      "allowedGenders": [
+        "female"
+      ],
+      "minAge": 18,
+      "requiredDocs": [
+        "aadhaar",
+        "ration_card",
+        "aadhaar_bank"
+      ]
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "Applicant must be an adult woman (18+ years) belonging to an eligible poor household.",
+        "Must not already have an LPG connection in the household."
+      ],
+      "kn": [
+        "ಅರ್ಜಿದಾರರು 18 ವರ್ಷ ಮೇಲ್ಪಟ್ಟ ಅರ್ಹ ಬಡ ಕುಟುಂಬದ ಮಹಿಳೆಯಾಗಿರಬೇಕು.",
+        "ಮನೆಯಲ್ಲಿ ಈಗಾಗಲೇ ಎಲ್‌ಪಿಜಿ ಸಂಪರ್ಕ ಇರಬಾರದು."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Households already possessing an LPG connection."
+      ],
+      "kn": [
+        "ಈಗಾಗಲೇ ಎಲ್‌ಪಿಜಿ ಸಂಪರ್ಕ ಹೊಂದಿರುವ ಕುಟುಂಬಗಳು."
+      ]
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "ration_card",
+        "name": {
+          "en": "BPL Ration Card",
+          "kn": "ಬಿಪಿಎಲ್ ರೇಷನ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar_bank",
+        "name": {
+          "en": "Bank Account Details",
+          "kn": "ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರಗಳು"
+        },
+        "type": "required"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "Apply online at pmuy.gov.in or visit your nearest LPG distributor (Indane, Bharatgas, HP Gas).",
+        "Submit Aadhaar, Ration Card, and Bank details for verification."
+      ],
+      "kn": [
+        "pmuy.gov.in ಮೂಲಕ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಅಥವಾ ಹತ್ತಿರದ ಗ್ಯಾಸ್ ಏಜೆನ್ಸಿಯಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ಪರಿಶೀಲನೆಗಾಗಿ ಆಧಾರ್, ರೇಷನ್ ಕಾರ್ಡ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ವಿವರಗಳನ್ನು ನೀಡಿ."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "Nearest LPG Distributor (Indane / HP / Bharatgas)"
+      ],
+      "kn": [
+        "ಹತ್ತಿರದ ಗ್ಯಾಸ್ ವಿತರಕರು"
+      ]
+    },
+    "officialPortal": "https://www.pmuy.gov.in/",
+    "officialSourceUrl": "https://www.pmuy.gov.in/",
+    "contactInfo": {
+      "en": "PMUY Helpline: 1800-266-6696",
+      "kn": "PMUY ಸಹಾಯವಾಣಿ: 1800-266-6696"
+    },
+    "commonMistakes": {
+      "en": [
+        "Applying when another family member already has an active LPG connection."
+      ],
+      "kn": [
+        "ಕುಟುಂಬದಲ್ಲಿ ಈಗಾಗಲೇ ಗ್ಯಾಸ್ ಸಂಪರ್ಕ ಇದ್ದರೂ ಮತ್ತೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು."
+      ]
+    },
+    "lastVerified": "2026-03-01"
+  },
+  {
+    "id": "mgnrega",
+    "beneficiaryCategory": "citizen",
+    "level": "central",
+    "applicableStates": [
+      "all_india"
+    ],
+    "category": "employment",
+    "verificationStatus": "verified",
+    "name": {
+      "en": "MGNREGA (Rural Employment Guarantee Scheme)",
+      "kn": "ಮನರೇಗಾ (ಗ್ರಾಮೀಣ ಉದ್ಯೋಗ ಖಾತರಿ ಯೋಜನೆ)"
+    },
+    "department": {
+      "en": "Ministry of Rural Development, Govt. of India",
+      "kn": "ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ ಸಚಿವಾಲಯ, ಭಾರತ ಸರ್ಕಾರ"
+    },
+    "shortDescription": {
+      "en": "Guarantees 100 days of wage employment per financial year to rural households doing unskilled manual work.",
+      "kn": "ಗ್ರಾಮೀಣ ಕುಟುಂಬಗಳಿಗೆ ಪ್ರತಿ ಆರ್ಥಿಕ ವರ್ಷದಲ್ಲಿ 100 ದಿನಗಳ ಕೂಲಿ ಉದ್ಯೋಗದ ಖಾತರಿ ನೀಡುವ ಯೋಜನೆ."
+    },
+    "benefits": {
+      "en": "Provides at least 100 days of guaranteed wage employment in a financial year with wages transferred directly to the worker’s bank/post office account.",
+      "kn": "ವರ್ಷಕ್ಕೆ ಕನಿಷ್ಠ 100 ದಿನಗಳ ಉದ್ಯೋಗ ಖಾತರಿ ಮತ್ತು ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಕೂಲಿ ಹಣ ಜಮಾ ಮಾಡಲಾಗುತ್ತದೆ."
+    },
+    "eligibilityRules": {
+      "allowedResidence": [
+        "rural"
+      ],
+      "minAge": 18,
+      "requiredDocs": [
+        "aadhaar",
+        "aadhaar_bank"
+      ]
+    },
+    "eligibilityConditionsText": {
+      "en": [
+        "Must be a rural household with adult members (18+ years) willing to do unskilled manual work."
+      ],
+      "kn": [
+        "ಗ್ರಾಮೀಣ ಪ್ರದೇಶದ ಕುಟುಂಬವಾಗಿದ್ದು 18 ವರ್ಷ ಮೇಲ್ಪಟ್ಟ ಸದಸ್ಯರು ಕೌಶಲ್ಯರಹಿತ ಕೆಲಸ ಮಾಡಲು ಸಿದ್ಧರಿರಬೇಕು."
+      ]
+    },
+    "exclusions": {
+      "en": [
+        "Urban households (MGNREGA is for rural areas)."
+      ],
+      "kn": [
+        "ನಗರ ಪ್ರದೇಶದ ಕುಟುಂಬಗಳು (ಮನರೇಗಾ ಗ್ರಾಮೀಣ ಪ್ರದೇಶಗಳಿಗೆ ಮಾತ್ರ)."
+      ]
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "en": "Aadhaar Card",
+          "kn": "ಆಧಾರ್ ಕಾರ್ಡ್"
+        },
+        "type": "required"
+      },
+      {
+        "id": "aadhaar_bank",
+        "name": {
+          "en": "Bank / Post Office Account",
+          "kn": "ಬ್ಯಾಂಕ್ / ಅಂಚೆ ಖಾತೆ"
+        },
+        "type": "required"
+      }
+    ],
+    "applicationSteps": {
+      "en": [
+        "Visit your local Gram Panchayat and apply for a MGNREGA Job Card.",
+        "Once your Job Card is issued, submit a written or oral request for work at the Gram Panchayat."
+      ],
+      "kn": [
+        "ನಿಮ್ಮ ಸ್ಥಳೀಯ ಗ್ರಾಮ ಪಂಚಾಯಿತಿಗೆ ಭೇಟಿ ನೀಡಿ ಮನರೇಗಾ ಜಾಬ್ ಕಾರ್ಡ್‌ಗಾಗಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+        "ಜಾಬ್ ಕಾರ್ಡ್ ಸಿಕ್ಕ ನಂತರ ಕೆಲಸಕ್ಕಾಗಿ ಗ್ರಾಮ ಪಂಚಾಯಿತಿಯಲ್ಲಿ ಅರ್ಜಿ ನೀಡಿ."
+      ]
+    },
+    "offlineLocations": {
+      "en": [
+        "Gram Panchayat Office"
+      ],
+      "kn": [
+        "ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಕಚೇರಿ"
+      ]
+    },
+    "officialPortal": "https://nrega.nic.in/",
+    "officialSourceUrl": "https://nrega.nic.in/",
+    "contactInfo": {
+      "en": "Contact your Gram Panchayat / Block Development Office",
+      "kn": "ನಿಮ್ಮ ಗ್ರಾಮ ಪಂಚಾಯಿತಿ / ತಾಲ್ಲೂಕು ಪಂಚಾಯಿತಿ ಸಂಪರ್ಕಿಸಿ"
+    },
+    "commonMistakes": {
+      "en": [
+        "Working without an active Job Card or Aadhaar-linked bank account."
+      ],
+      "kn": [
+        "ಜಾಬ್ ಕಾರ್ಡ್ ಅಥವಾ ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವ ಬ್ಯಾಂಕ್ ಖಾತೆ ಇಲ್ಲದೆ ಕೆಲಸ ಮಾಡುವುದು."
+      ]
+    },
+    "lastVerified": "2026-03-01"
+  }
+]

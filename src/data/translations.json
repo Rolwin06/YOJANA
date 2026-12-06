@@ -1,0 +1,478 @@
+{
+  "en": {
+    "appName": "YojanaAI",
+    "tagline": "Find Your Scheme. Understand Your Benefits. Claim What You Deserve.",
+    "nav": {
+      "home": "Home",
+      "explore": "Explore Schemes",
+      "checkEligibility": "Check Eligibility",
+      "about": "About",
+      "getStarted": "Get Started",
+      "language": "ಕನ್ನಡ"
+    },
+    "home": {
+      "badge": "All-India Government Scheme Assistant",
+      "headline": "Find Government Schemes You May Be Eligible For.",
+      "description": "Discover scholarships, agricultural subsidies and government welfare benefits based on your personal circumstances. Understand your eligibility, required documents and how to apply – all in one place.",
+      "ctaCheck": "Check My Eligibility",
+      "ctaBrowse": "Explore All Schemes",
+      "disclaimer": "YojanaAI provides preliminary informational matching. Final eligibility and approval are determined by the concerned government department.",
+      "categoriesTitle": "Who Is YojanaAI For?",
+      "studentTitle": "Students",
+      "studentDesc": "Scholarships, fee reimbursement, education assistance, and skill development.",
+      "farmerTitle": "Farmers",
+      "farmerDesc": "Agricultural subsidies, crop insurance, income support, irrigation, and KCC loans.",
+      "citizenTitle": "General Citizens",
+      "citizenDesc": "Housing assistance, healthcare support, employment, and pension schemes.",
+      "howItWorksTitle": "How YojanaAI Works",
+      "step1Title": "1. Tell Us About Yourself",
+      "step1Desc": "Answer a few simple questions tailored to your category.",
+      "step2Title": "2. Find Matching Schemes",
+      "step2Desc": "Our rule-based engine checks Central and State schemes for you.",
+      "step3Title": "3. Understand Your Benefits",
+      "step3Desc": "See why you match and which documents you already have or need.",
+      "step4Title": "4. Follow the Application Process",
+      "step4Desc": "Get step-by-step instructions and official government portal links."
+    },
+    "questionnaire": {
+      "title": "Eligibility Assistant",
+      "subtitle": "Answer simple questions one at a time. You can skip optional questions or go back anytime.",
+      "questionOf": "Step {current} of {total}",
+      "back": "Back",
+      "next": "Next",
+      "skip": "Skip",
+      "restart": "Restart",
+      "findSchemes": "Find Matching Schemes",
+      "summaryTitle": "Review Your Answers",
+      "summarySubtitle": "Check your details below before viewing matching schemes.",
+      "notSelected": "Not selected",
+      "searchState": "Search your State or Union Territory...",
+      "noStateFound": "No state found",
+      "q0": {
+        "question": "Which type of government assistance are you looking for?",
+        "options": {
+          "student": "Student / Education",
+          "farmer": "Farmer / Agriculture",
+          "citizen": "General Citizen / Welfare",
+          "all": "I am not sure – Show me all relevant schemes"
+        }
+      },
+      "stateQ": {
+        "question": "Which State or Union Territory do you live in?",
+        "hint": "We will show Central Government schemes plus schemes from your State."
+      },
+      "student": {
+        "eduQuestion": "What is your current education level?",
+        "eduOptions": {
+          "school": "School Education (Class 1–10)",
+          "pre_university": "Pre-University / Class 11–12",
+          "diploma": "Diploma / ITI",
+          "undergraduate": "Undergraduate (Degree / B.E. / B.Sc.)",
+          "postgraduate": "Postgraduate (Master's)",
+          "phd": "PhD / Research",
+          "vocational": "Vocational / Skill Development"
+        },
+        "incomeQuestion": "What is your annual family income?",
+        "incomeOptions": {
+          "below_2_5l": "Up to ₹2.5 Lakh",
+          "2_5l_to_4_5l": "₹2.5 Lakh – ₹4.5 Lakh",
+          "above_4_5l": "Above ₹4.5 Lakh",
+          "unknown": "I don't know"
+        },
+        "catQuestion": "Social category (only used for category-specific scholarships)",
+        "catOptions": {
+          "general": "General",
+          "obc": "OBC",
+          "sc": "SC",
+          "st": "ST",
+          "minority": "Minority",
+          "skip": "Prefer not to say"
+        }
+      },
+      "farmer": {
+        "assistQuestion": "What kind of farming assistance do you need?",
+        "assistOptions": {
+          "income_support": "Crop income support",
+          "crop_insurance": "Crop insurance",
+          "equipment_subsidy": "Farm equipment subsidy",
+          "irrigation": "Irrigation assistance",
+          "loans": "Agricultural loans",
+          "all": "All available farmer schemes"
+        },
+        "landQuestion": "What is your land ownership status?",
+        "landOptions": {
+          "owner": "I own agricultural land",
+          "tenant": "I cultivate rented or leased land",
+          "sharecropper": "I am a sharecropper",
+          "landless": "I am a landless agricultural worker"
+        },
+        "sizeQuestion": "How much agricultural land do you own or cultivate?",
+        "sizeOptions": {
+          "small_marginal": "Small / Marginal (up to 2 hectares)",
+          "medium": "Medium (2–10 hectares)",
+          "large": "Large (above 10 hectares)",
+          "unknown": "I don't know"
+        }
+      },
+      "citizen": {
+        "ageQuestion": "What is your age group?",
+        "ageOptions": {
+          "18_40": "18 – 40 years",
+          "41_60": "41 – 60 years",
+          "above_60": "Above 60 years",
+          "below_18": "Below 18 years"
+        },
+        "residenceQuestion": "Where do you reside?",
+        "residenceOptions": {
+          "rural": "Rural area (Village / Gram Panchayat)",
+          "urban": "Urban area (Town / City)"
+        },
+        "incomeQuestion": "What is your annual family income?",
+        "incomeOptions": {
+          "below_2_5l": "Up to ₹2.5 Lakh",
+          "2_5l_to_6l": "₹2.5 Lakh – ₹6 Lakh",
+          "above_6l": "Above ₹6 Lakh",
+          "unknown": "I don't know"
+        },
+        "genderQuestion": "Gender (optional, for women-specific schemes)",
+        "genderOptions": {
+          "female": "Female",
+          "male": "Male",
+          "other": "Other"
+        }
+      },
+      "docs": {
+        "question": "Which documents do you currently have?",
+        "hint": "Select all that apply",
+        "options": {
+          "aadhaar": "Aadhaar Card",
+          "aadhaar_bank": "Aadhaar-linked Bank Account",
+          "income_cert": "Income Certificate",
+          "caste_cert": "Caste Certificate",
+          "rtc": "RTC / Pahani (Land Record)",
+          "fruits_id": "FRUITS ID (Karnataka)",
+          "ration_card": "Ration Card (BPL / Antyodaya)",
+          "bonafide": "School / College Bonafide & Marksheet",
+          "unknown_docs": "I don't know what these documents are"
+        }
+      }
+    },
+    "eligibility": {
+      "likely_eligible": "Likely Eligible – Documents Ready",
+      "potentially_eligible": "Potentially Eligible – Action Required",
+      "needs_verification": "Needs Further Verification",
+      "not_matching": "Not Matching Current Rules"
+    },
+    "results": {
+      "title": "Your Recommended Schemes",
+      "subtitle": "Preliminary matches based on your answers.",
+      "editAnswers": "Edit Answers",
+      "searchPlaceholder": "Search schemes...",
+      "filterAll": "All Categories",
+      "sortBy": "Sort by",
+      "sortEligibility": "Eligibility Status",
+      "sortName": "Scheme Name",
+      "missingDocs": "Missing documents:",
+      "noMissingDocs": "All required documents available",
+      "howToApply": "How to Apply",
+      "noResults": "No schemes match your search or filter.",
+      "clearFilters": "Clear Filters",
+      "showAllToggle": "Show non-matching schemes too"
+    },
+    "explore": {
+      "title": "Explore All Government Schemes",
+      "subtitle": "Search and filter verified Central and State Government schemes across India.",
+      "beneficiaryAll": "All Beneficiaries",
+      "levelAll": "Central & State",
+      "levelCentral": "Central Govt",
+      "levelState": "State Govt",
+      "stateAll": "All States / UTs"
+    },
+    "details": {
+      "backToResults": "Back to Schemes",
+      "whatYouGet": "What Benefits Will You Receive?",
+      "whyQualify": "Eligibility Conditions",
+      "docsRequired": "Required Documents (Interactive Checklist)",
+      "docAvailable": "Available",
+      "docNeeded": "Still Needed",
+      "docConditional": "May Be Required",
+      "howToApplyTitle": "How to Apply – Step by Step",
+      "offlineCentres": "Offline Assistance Locations",
+      "explainTerms": "Difficult Government Terms Explained",
+      "commonMistakes": "Common Mistakes to Avoid",
+      "officialInfo": "Official Information",
+      "department": "Ministry / Department",
+      "officialPortal": "Official Portal",
+      "lastVerified": "Last Verified",
+      "exclusions": "Who Cannot Apply (Exclusions)",
+      "aiHelperTitle": "Ask YojanaAI Assistant (Optional Gemini AI)",
+      "aiHelperDesc": "Ask a question about this scheme in simple language. Answers use only verified scheme details.",
+      "aiPlaceholder": "e.g., What does DBT mean or how do I apply?",
+      "aiAskBtn": "Ask",
+      "aiLoading": "Getting answer..."
+    },
+    "categories": {
+      "student": "Students",
+      "farmer": "Farmers",
+      "citizen": "General Citizens",
+      "scholarship": "Scholarships",
+      "income_support": "Income Support",
+      "crop_insurance": "Crop Insurance",
+      "equipment_subsidy": "Farm Equipment",
+      "irrigation": "Irrigation",
+      "loans": "Agricultural Loans",
+      "housing": "Housing",
+      "healthcare": "Healthcare",
+      "pension": "Pension",
+      "welfare": "Welfare",
+      "employment": "Employment"
+    },
+    "footer": {
+      "about": "YojanaAI helps Indian students, farmers, and citizens discover government welfare schemes and understand how to apply.",
+      "disclaimer": "Disclaimer: YojanaAI is an informational platform. Final eligibility and approval are determined by the respective government departments.",
+      "resources": "Official Resources"
+    },
+    "common": {
+      "loading": "Loading...",
+      "error": "Something went wrong. Please try again."
+    }
+  },
+  "kn": {
+    "appName": "ಯೋಜನಾ AI",
+    "tagline": "ನಿಮ್ಮ ಯೋಜನೆಯನ್ನು ಹುಡುಕಿ. ಪ್ರಯೋಜನಗಳನ್ನು ತಿಳಿಯಿರಿ. ನಿಮ್ಮ ಹಕ್ಕನ್ನು ಪಡೆಯಿರಿ.",
+    "nav": {
+      "home": "ಮುಖಪುಟ",
+      "explore": "ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಿ",
+      "checkEligibility": "ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ",
+      "about": "ನಮ್ಮ ಬಗ್ಗೆ",
+      "getStarted": "ಪ್ರಾರಂಭಿಸಿ",
+      "language": "English"
+    },
+    "home": {
+      "badge": "ಅಖಿಲ ಭಾರತ ಸರ್ಕಾರಿ ಯೋಜನಾ ಸಹಾಯಕ",
+      "headline": "ನೀವು ಅರ್ಹರಾಗಬಹುದಾದ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳನ್ನು ಸುಲಭವಾಗಿ ಹುಡುಕಿ.",
+      "description": "ನಿಮ್ಮ ಪರಿಸ್ಥಿತಿಗೆ ಅನುಗುಣವಾಗಿ ವಿದ್ಯಾರ್ಥಿವೇತನ, ಕೃಷಿ ಸಬ್ಸಿಡಿ ಮತ್ತು ಸರ್ಕಾರಿ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳನ್ನು ತಿಳಿಯಿರಿ. ಅರ್ಹತೆ, ಬೇಕಾದ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ – ಎಲ್ಲವೂ ಒಂದೇ ಕಡೆ.",
+      "ctaCheck": "ನನ್ನ ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ",
+      "ctaBrowse": "ಎಲ್ಲಾ ಯೋಜನೆಗಳನ್ನು ನೋಡಿ",
+      "disclaimer": "ಯೋಜನಾ AI ಒಂದು ಮಾಹಿತಿ ವೇದಿಕೆಯಾಗಿದೆ. ಅಂತಿಮ ಅರ್ಹತೆ ಮತ್ತು ಅನುಮೋದನೆಯನ್ನು ಸಂಬಂಧಪಟ್ಟ ಸರ್ಕಾರಿ ಇಲಾಖೆಗಳು ನಿರ್ಧರಿಸುತ್ತವೆ.",
+      "categoriesTitle": "ಯೋಜನಾ AI ಯಾರಿಗಾಗಿ?",
+      "studentTitle": "ವಿದ್ಯಾರ್ಥಿಗಳು",
+      "studentDesc": "ವಿದ್ಯಾರ್ಥಿವೇತನ, ಶುಲ್ಕ ಮರುಪಾವತಿ, ಶಿಕ್ಷಣ ನೆರವು ಮತ್ತು ಕೌಶಲ್ಯ ಅಭಿವೃದ್ಧಿ.",
+      "farmerTitle": "ರೈತರು",
+      "farmerDesc": "ಕೃಷಿ ಸಬ್ಸಿಡಿ, ಬೆಳೆ ವಿಮೆ, ಆದಾಯ ಬೆಂಬಲ, ನೀರಾವರಿ ಮತ್ತು KCC ಸಾಲಗಳು.",
+      "citizenTitle": "ಸಾಮಾನ್ಯ ನಾಗರಿಕರು",
+      "citizenDesc": "ವಸತಿ ನೆರವು, ಆರೋಗ್ಯ ವಿಮೆ, ಉದ್ಯೋಗ ಮತ್ತು ಪಿಂಚಣಿ ಯೋಜನೆಗಳು.",
+      "howItWorksTitle": "ಯೋಜನಾ AI ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ",
+      "step1Title": "1. ನಿಮ್ಮ ವಿವರಗಳನ್ನು ತಿಳಿಸಿ",
+      "step1Desc": "ನಿಮ್ಮ ವರ್ಗಕ್ಕೆ ತಕ್ಕ ಸರಳ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ.",
+      "step2Title": "2. ಸೂಕ್ತ ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಿ",
+      "step2Desc": "ನಮ್ಮ ನಿಯಮ-ಆಧಾರಿತ ವ್ಯವಸ್ಥೆಯು ಕೇಂದ್ರ ಮತ್ತು ರಾಜ್ಯ ಯೋಜನೆಗಳನ್ನು ಪರಿಶೀಲಿಸುತ್ತದೆ.",
+      "step3Title": "3. ಪ್ರಯೋಜನಗಳನ್ನು ತಿಳಿಯಿರಿ",
+      "step3Desc": "ನೀವು ಏಕೆ ಅರ್ಹರು ಮತ್ತು ಯಾವ ದಾಖಲೆಗಳು ಬೇಕು ಎಂದು ನೋಡಿ.",
+      "step4Title": "4. ಅರ್ಜಿ ವಿಧಾನವನ್ನು ಅನುಸರಿಸಿ",
+      "step4Desc": "ಹಂತ-ಹಂತದ ಮಾರ್ಗದರ್ಶಿ ಮತ್ತು ಅಧಿಕೃತ ಸರ್ಕಾರಿ ಪೋರ್ಟಲ್ ಲಿಂಕ್‌ಗಳನ್ನು ಪಡೆಯಿರಿ."
+    },
+    "questionnaire": {
+      "title": "ಅರ್ಹತಾ ಸಹಾಯಕ",
+      "subtitle": "ಒಂದೊಂದಾಗಿ ಸರಳ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ. ನೀವು ಯಾವಾಗ ಬೇಕಾದರೂ ಹಿಂದಕ್ಕೆ ಹೋಗಬಹುದು.",
+      "questionOf": "ಹಂತ {current} / {total}",
+      "back": "ಹಿಂದೆ",
+      "next": "ಮುಂದೆ",
+      "skip": "ಬಿಟ್ಟುಬಿಡಿ",
+      "restart": "ಮತ್ತೆ ಪ್ರಾರಂಭಿಸಿ",
+      "findSchemes": "ಸೂಕ್ತ ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಿ",
+      "summaryTitle": "ನಿಮ್ಮ ಉತ್ತರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ",
+      "summarySubtitle": "ಯೋಜನೆಗಳನ್ನು ನೋಡುವ ಮೊದಲು ನಿಮ್ಮ ವಿವರಗಳನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+      "notSelected": "ಆಯ್ಕೆ ಮಾಡಿಲ್ಲ",
+      "searchState": "ನಿಮ್ಮ ರಾಜ್ಯ ಅಥವಾ ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶವನ್ನು ಹುಡುಕಿ...",
+      "noStateFound": "ಯಾವುದೇ ರಾಜ್ಯ ಕಂಡುಬಂದಿಲ್ಲ",
+      "q0": {
+        "question": "ನಿಮಗೆ ಯಾವ ರೀತಿಯ ಸರ್ಕಾರಿ ಸಹಾಯ ಬೇಕು?",
+        "options": {
+          "student": "ವಿದ್ಯಾರ್ಥಿ / ಶಿಕ್ಷಣ",
+          "farmer": "ರೈತ / ಕೃಷಿ",
+          "citizen": "ಸಾಮಾನ್ಯ ನಾಗರಿಕ / ಕಲ್ಯಾಣ",
+          "all": "ನನಗೆ ಖಚಿತವಿಲ್ಲ – ಎಲ್ಲಾ ಸೂಕ್ತ ಯೋಜನೆಗಳನ್ನು ತೋರಿಸಿ"
+        }
+      },
+      "stateQ": {
+        "question": "ನೀವು ಯಾವ ರಾಜ್ಯ ಅಥವಾ ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶದಲ್ಲಿ ವಾಸಿಸುತ್ತಿದ್ದೀರಿ?",
+        "hint": "ಕೇಂದ್ರ ಸರ್ಕಾರದ ಯೋಜನೆಗಳು ಮತ್ತು ನಿಮ್ಮ ರಾಜ್ಯದ ಯೋಜನೆಗಳನ್ನು ತೋರಿಸಲಾಗುತ್ತದೆ."
+      },
+      "student": {
+        "eduQuestion": "ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಶಿಕ್ಷಣದ ಮಟ್ಟ ಯಾವುದು?",
+        "eduOptions": {
+          "school": "ಶಾಲಾ ಶಿಕ್ಷಣ (1–10ನೇ ತರಗತಿ)",
+          "pre_university": "ಪಿಯುಸಿ / 11–12ನೇ ತರಗತಿ",
+          "diploma": "ಡಿಪ್ಲೊಮಾ / ITI",
+          "undergraduate": "ಪದವಿ (Degree / B.E. / B.Sc.)",
+          "postgraduate": "ಸ್ನಾತಕೋತ್ತರ (Master's)",
+          "phd": "ಪಿಎಚ್‌ಡಿ / ಸಂಶೋಧನೆ",
+          "vocational": "ವೃತ್ತಿಪರ / ಕೌಶಲ್ಯ ತರಬೇತಿ"
+        },
+        "incomeQuestion": "ನಿಮ್ಮ ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ಎಷ್ಟು?",
+        "incomeOptions": {
+          "below_2_5l": "₹2.5 ಲಕ್ಷದವರೆಗೆ",
+          "2_5l_to_4_5l": "₹2.5 ಲಕ್ಷ – ₹4.5 ಲಕ್ಷ",
+          "above_4_5l": "₹4.5 ಲಕ್ಷಕ್ಕಿಂತ ಹೆಚ್ಚು",
+          "unknown": "ನನಗೆ ಗೊತ್ತಿಲ್ಲ"
+        },
+        "catQuestion": "ಸಾಮಾಜಿಕ ವರ್ಗ (ವರ್ಗ-ನಿರ್ದಿಷ್ಟ ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೆ ಮಾತ್ರ)",
+        "catOptions": {
+          "general": "ಸಾಮಾನ್ಯ (General)",
+          "obc": "ಹಿಂದುಳಿದ ವರ್ಗ (OBC)",
+          "sc": "ಪರಿಶಿಷ್ಟ ಜಾತಿ (SC)",
+          "st": "ಪರಿಶಿಷ್ಟ ಪಂಗಡ (ST)",
+          "minority": "ಅಲ್ಪಸಂಖ್ಯಾತ",
+          "skip": "ತಿಳಿಸಲು ಇಷ್ಟವಿಲ್ಲ"
+        }
+      },
+      "farmer": {
+        "assistQuestion": "ನಿಮಗೆ ಯಾವ ರೀತಿಯ ಕೃಷಿ ಸಹಾಯ ಬೇಕು?",
+        "assistOptions": {
+          "income_support": "ಬೆಳೆ ಆದಾಯ ಬೆಂಬಲ",
+          "crop_insurance": "ಬೆಳೆ ವಿಮೆ",
+          "equipment_subsidy": "ಕೃಷಿ ಉಪಕರಣ ಸಬ್ಸಿಡಿ",
+          "irrigation": "ನೀರಾವರಿ ಸಹಾಯ",
+          "loans": "ಕೃಷಿ ಸಾಲಗಳು",
+          "all": "ಎಲ್ಲಾ ರೈತ ಯೋಜನೆಗಳು"
+        },
+        "landQuestion": "ನಿಮ್ಮ ಭೂಮಿಯ ಮಾಲೀಕತ್ವದ ಸ್ಥಿತಿ ಏನು?",
+        "landOptions": {
+          "owner": "ನನ್ನ ಸ್ವಂತ ಕೃಷಿ ಭೂಮಿ ಇದೆ",
+          "tenant": "ನಾನು ಬಾಡಿಗೆ/ಗುತ್ತಿಗೆ ಭೂಮಿಯಲ್ಲಿ ಕೃಷಿ ಮಾಡುತ್ತೇನೆ",
+          "sharecropper": "ನಾನು ಪಾಲುಗಾರಿಕೆ ಕೃಷಿಕ",
+          "landless": "ನಾನು ಭೂರಹಿತ ಕೃಷಿ ಕಾರ್ಮಿಕ"
+        },
+        "sizeQuestion": "ನೀವು ಎಷ್ಟು ಕೃಷಿ ಭೂಮಿಯನ್ನು ಹೊಂದಿದ್ದೀರಿ ಅಥವಾ ಸಾಗುವಳಿ ಮಾಡುತ್ತೀರಿ?",
+        "sizeOptions": {
+          "small_marginal": "ಸಣ್ಣ / ಅತಿ ಸಣ್ಣ (2 ಹೆಕ್ಟೇರ್‌ವರೆಗೆ)",
+          "medium": "ಮಧ್ಯಮ (2–10 ಹೆಕ್ಟೇರ್)",
+          "large": "ದೊಡ್ಡದು (10 ಹೆಕ್ಟೇರ್‌ಗಿಂತ ಹೆಚ್ಚು)",
+          "unknown": "ನನಗೆ ಗೊತ್ತಿಲ್ಲ"
+        }
+      },
+      "citizen": {
+        "ageQuestion": "ನಿಮ್ಮ ವಯಸ್ಸಿನ ಗುಂಪು ಯಾವುದು?",
+        "ageOptions": {
+          "18_40": "18 – 40 ವರ್ಷ",
+          "41_60": "41 – 60 ವರ್ಷ",
+          "above_60": "60 ವರ್ಷ ಮೇಲ್ಪಟ್ಟವರು",
+          "below_18": "18 ವರ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ"
+        },
+        "residenceQuestion": "ನೀವು ಎಲ್ಲಿ ವಾಸಿಸುತ್ತಿದ್ದೀರಿ?",
+        "residenceOptions": {
+          "rural": "ಗ್ರಾಮೀಣ ಪ್ರದೇಶ (ಹಳ್ಳಿ / ಗ್ರಾಮ ಪಂಚಾಯಿತಿ)",
+          "urban": "ನಗರ ಪ್ರದೇಶ (ಪಟ್ಟಣ / ನಗರ)"
+        },
+        "incomeQuestion": "ನಿಮ್ಮ ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ಎಷ್ಟು?",
+        "incomeOptions": {
+          "below_2_5l": "₹2.5 ಲಕ್ಷದವರೆಗೆ",
+          "2_5l_to_6l": "₹2.5 ಲಕ್ಷ – ₹6 ಲಕ್ಷ",
+          "above_6l": "₹6 ಲಕ್ಷಕ್ಕಿಂತ ಹೆಚ್ಚು",
+          "unknown": "ನನಗೆ ಗೊತ್ತಿಲ್ಲ"
+        },
+        "genderQuestion": "ಲಿಂಗ (ಐಚ್ಛಿಕ, ಮಹಿಳಾ ಯೋಜನೆಗಳಿಗಾಗಿ)",
+        "genderOptions": {
+          "female": "ಮಹಿಳೆ",
+          "male": "ಪುರುಷ",
+          "other": "ಇತರೆ"
+        }
+      },
+      "docs": {
+        "question": "ನಿಮ್ಮ ಬಳಿ ಪ್ರಸ್ತುತ ಯಾವ ದಾಖಲೆಗಳಿವೆ?",
+        "hint": "ನಿಮ್ಮ ಬಳಿ ಇರುವ ಎಲ್ಲಾ ದಾಖಲೆಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+        "options": {
+          "aadhaar": "ಆಧಾರ್ ಕಾರ್ಡ್",
+          "aadhaar_bank": "ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿರುವ ಬ್ಯಾಂಕ್ ಖಾತೆ",
+          "income_cert": "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+          "caste_cert": "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ",
+          "rtc": "ಆರ್‌ಟಿಸಿ (RTC) / ಪಹಣಿ",
+          "fruits_id": "ಫ್ರೂಟ್ಸ್ (FRUITS) ಐಡಿ",
+          "ration_card": "ರೇಷನ್ ಕಾರ್ಡ್ (BPL / ಅಂತ್ಯೋದಯ)",
+          "bonafide": "ಶಾಲಾ / ಕಾಲೇಜು ಬೋನಫೈಡ್ ಮತ್ತು ಅಂಕಪಟ್ಟಿ",
+          "unknown_docs": "ಈ ದಾಖಲೆಗಳು ಯಾವುವು ಎಂದು ನನಗೆ ಗೊತ್ತಿಲ್ಲ"
+        }
+      }
+    },
+    "eligibility": {
+      "likely_eligible": "ಅರ್ಹರಾಗುವ ಸಾಧ್ಯತೆ ಇದೆ – ದಾಖಲೆಗಳು ಸಿದ್ಧವಾಗಿವೆ",
+      "potentially_eligible": "ಅರ್ಹರಾಗಬಹುದು – ಕ್ರಮ ಅಗತ್ಯವಿದೆ",
+      "needs_verification": "ಹೆಚ್ಚಿನ ಪರಿಶೀಲನೆ ಅಗತ್ಯವಿದೆ",
+      "not_matching": "ಪ್ರಸ್ತುತ ನಿಯಮಗಳಿಗೆ ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ"
+    },
+    "results": {
+      "title": "ನಿಮಗೆ ಶಿಫಾರಸು ಮಾಡಲಾದ ಯೋಜನೆಗಳು",
+      "subtitle": "ನಿಮ್ಮ ಉತ್ತರಗಳ ಆಧಾರದ ಮೇಲೆ ಪ್ರಾಥಮಿಕ ಅರ್ಹತಾ ವಿವರ.",
+      "editAnswers": "ಉತ್ತರಗಳನ್ನು ಬದಲಿಸಿ",
+      "searchPlaceholder": "ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಿ...",
+      "filterAll": "ಎಲ್ಲಾ ವಿಭಾಗಗಳು",
+      "sortBy": "ವಿಂಗಡಿಸಿ",
+      "sortEligibility": "ಅರ್ಹತೆ ಸ್ಥಿತಿ",
+      "sortName": "ಯೋಜನೆಯ ಹೆಸರು",
+      "missingDocs": "ಕೊರತೆಯಿರುವ ದಾಖಲೆಗಳು:",
+      "noMissingDocs": "ಬೇಕಾದ ಎಲ್ಲಾ ದಾಖಲೆಗಳು ಲಭ್ಯವಿವೆ",
+      "howToApply": "ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು ಹೇಗೆ",
+      "noResults": "ನಿಮ್ಮ ಹುಡುಕಾಟಕ್ಕೆ ಯಾವುದೇ ಯೋಜನೆಗಳು ಕಂಡುಬಂದಿಲ್ಲ.",
+      "clearFilters": "ಫಿಲ್ಟರ್‌ಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ",
+      "showAllToggle": "ಹೊಂದಿಕೆಯಾಗದ ಯೋಜನೆಗಳನ್ನೂ ತೋರಿಸಿ"
+    },
+    "explore": {
+      "title": "ಎಲ್ಲಾ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಿ",
+      "subtitle": "ಭಾರತದಾದ್ಯಂತ ಇರುವ ಕೇಂದ್ರ ಮತ್ತು ರಾಜ್ಯ ಸರ್ಕಾರದ ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಿ.",
+      "beneficiaryAll": "ಎಲ್ಲಾ ಫಲಾನುಭವಿಗಳು",
+      "levelAll": "ಕೇಂದ್ರ ಮತ್ತು ರಾಜ್ಯ",
+      "levelCentral": "ಕೇಂದ್ರ ಸರ್ಕಾರ",
+      "levelState": "ರಾಜ್ಯ ಸರ್ಕಾರ",
+      "stateAll": "ಎಲ್ಲಾ ರಾಜ್ಯಗಳು / UT"
+    },
+    "details": {
+      "backToResults": "ಯೋಜನೆಗಳಿಗೆ ಹಿಂತಿರುಗಿ",
+      "whatYouGet": "ನಿಮಗೆ ಏನು ಸಿಗುತ್ತದೆ?",
+      "whyQualify": "ಅರ್ಹತಾ ನಿಯಮಗಳು",
+      "docsRequired": "ಬೇಕಾದ ದಾಖಲೆಗಳು (ಪರಿಶೀಲನಾ ಪಟ್ಟಿ)",
+      "docAvailable": "ಲಭ್ಯವಿದೆ",
+      "docNeeded": "ಇನ್ನೂ ಬೇಕಾಗಿದೆ",
+      "docConditional": "ಅಗತ್ಯವಿರಬಹುದು",
+      "howToApplyTitle": "ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ – ಹಂತ ಹಂತವಾಗಿ",
+      "offlineCentres": "ಆಫ್‌ಲೈನ್ ಸಹಾಯ ಕೇಂದ್ರಗಳು",
+      "explainTerms": "ಕಠಿಣ ಸರ್ಕಾರಿ ಪದಗಳ ಸರಳ ವಿವರಣೆ",
+      "commonMistakes": "ತಪ್ಪಿಸಬೇಕಾದ ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು",
+      "officialInfo": "ಅಧಿಕೃತ ಮಾಹಿತಿ",
+      "department": "ಸಚಿವಾಲಯ / ಇಲಾಖೆ",
+      "officialPortal": "ಅಧಿಕೃತ ಪೋರ್ಟಲ್",
+      "lastVerified": "ಕೊನೆಯದಾಗಿ ಪರಿಶೀಲಿಸಿದ ದಿನಾಂಕ",
+      "exclusions": "ಯಾರು ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ",
+      "aiHelperTitle": "ಯೋಜನಾ AI ಸಹಾಯಕ (ಐಚ್ಛಿಕ Gemini AI)",
+      "aiHelperDesc": "ಈ ಯೋಜನೆಯ ಬಗ್ಗೆ ಸರಳ ಭಾಷೆಯಲ್ಲಿ ಪ್ರಶ್ನೆ ಕೇಳಿ. ಉತ್ತರಗಳು ಅಧಿಕೃತ ಮಾಹಿತಿಯನ್ನು ಮಾತ್ರ ಆಧರಿಸಿರುತ್ತವೆ.",
+      "aiPlaceholder": "ಉದಾ: DBT ಎಂದರೇನು ಅಥವಾ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು ಹೇಗೆ?",
+      "aiAskBtn": "ಕೇಳಿ",
+      "aiLoading": "ಉತ್ತರ ಪಡೆಯಲಾಗುತ್ತಿದೆ..."
+    },
+    "categories": {
+      "student": "ವಿದ್ಯಾರ್ಥಿಗಳು",
+      "farmer": "ರೈತರು",
+      "citizen": "ಸಾಮಾನ್ಯ ನಾಗರಿಕರು",
+      "scholarship": "ವಿದ್ಯಾರ್ಥಿವೇತನ",
+      "income_support": "ಆದಾಯ ಬೆಂಬಲ",
+      "crop_insurance": "ಬೆಳೆ ವಿಮೆ",
+      "equipment_subsidy": "ಕೃಷಿ ಉಪಕರಣ",
+      "irrigation": "ನೀರಾವರಿ",
+      "loans": "ಕೃಷಿ ಸಾಲಗಳು",
+      "housing": "ವಸತಿ",
+      "healthcare": "ಆರೋಗ್ಯ",
+      "pension": "ಪಿಂಚಣಿ",
+      "welfare": "ಕಲ್ಯಾಣ",
+      "employment": "ಉದ್ಯೋಗ"
+    },
+    "footer": {
+      "about": "ಯೋಜನಾ AI ಭಾರತದ ವಿದ್ಯಾರ್ಥಿಗಳು, ರೈತರು ಮತ್ತು ನಾಗರಿಕರಿಗೆ ಸರ್ಕಾರಿ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಲು ಮತ್ತು ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+      "disclaimer": "ಹಕ್ಕುತ್ಯಾಗ: ಯೋಜನಾ AI ಒಂದು ಮಾಹಿತಿ ವೇದಿಕೆಯಾಗಿದೆ. ಅಂತಿಮ ಅರ್ಹತೆ ಮತ್ತು ಅನುಮೋದನೆಯನ್ನು ಸಂಬಂಧಪಟ್ಟ ಸರ್ಕಾರಿ ಇಲಾಖೆಗಳು ನಿರ್ಧರಿಸುತ್ತವೆ.",
+      "resources": "ಅಧಿಕೃತ ಸಂಪನ್ಮೂಲಗಳು"
+    },
+    "common": {
+      "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
+      "error": "ಏನೋ ತಪ್ಪಾಗಿದೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+    }
+  }
+}
